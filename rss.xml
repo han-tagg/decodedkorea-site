@@ -6,7 +6,75 @@
 <description>Decoding Korean cosmetic ingredients, chemical regulations, and safety data. Powered by real regulatory databases covering 21,000+ ingredients and 47,000+ chemical substances.</description>
 <language>en</language>
 <atom:link href="https://www.decodedkorea.org/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 15 Nov 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 12:56:00 +0000</lastBuildDate>
+<item>
+<title>EU Omnibus VII and VIII: 36 Newly Banned Cosmetic Substances and Where Korea Stands</title>
+<link>https://www.decodedkorea.org/2026/12/eu-omnibus-vii-viii-banned-substances-korea.html</link>
+<guid isPermaLink="true">https://www.decodedkorea.org/2026/12/eu-omnibus-vii-viii-banned-substances-korea.html</guid>
+<pubDate>Mon, 07 Dec 2026 12:56:00 +0000</pubDate>
+<category>K-Beauty: Regulations</category>
+<category>K-Beauty: Ingredients</category>
+<description>&lt;p style="line-height:1.7;"&gt;Two EU regulations that took effect in September 2025 and May 2026 added &lt;strong&gt;36 substances&lt;/strong&gt; to Annex II of the Cosmetics Regulation, the list of substances that cosmetic products must not contain. Regulation (EU) 2025/877, known as Omnibus VII, applied from 1 September 2025. Regulation (EU) 2026/78, Omnibus VIII, applied from 1 May 2026. Neither set a later date for products already in distribution: from the application date, a product containing one of the substances could not be placed on the EU market or made available there.&lt;/p&gt;
+
+&lt;p style="line-height:1.7;"&gt;We checked all 36 against Korea's cosmetic ingredient rules. &lt;strong&gt;None of them is named in Korea's lists of prohibited or restricted ingredients&lt;/strong&gt; as of MFDS Notice No. 2026-19 (18 March 2026). One, 4-nitrosomorpholine, falls under Korea's group ban on nitrosamines. For the other 35, a formula that meets Korean rules can still contain a substance the EU now prohibits.&lt;/p&gt;
+
+&lt;h2 style="font-size:1.5em;font-weight:bold;"&gt;What the two EU regulations changed&lt;/h2&gt;
+
+&lt;p style="line-height:1.7;"&gt;The additions follow the classification of these substances as carcinogenic, mutagenic or toxic for reproduction (CMR) under the EU's chemical classification rules, in Delegated Regulations (EU) 2024/197 and 2024/2564. Article 15 of the Cosmetics Regulation prohibits CMR substances in cosmetics. A substance in category 2 can be used only if the Scientific Committee on Consumer Safety (SCCS) has found it safe, and one in category 1A or 1B only under narrower conditions, so each round of classifications is followed by an Omnibus regulation that adds the affected substances to Annex II unless an exception applies. Categories 1A and 1B cover substances known or presumed to have these effects in humans, and category 2 covers suspected ones. The 36 include both: trimethylbenzoyl diphenylphosphine oxide (TPO) is in category 1B, while transfluthrin and difenoconazole are in category 2. Omnibus VII added entries 1731 to 1751, and Omnibus VIII added entries 1752 to 1766.&lt;/p&gt;
+
+&lt;p style="line-height:1.7;"&gt;The two regulations did more than add prohibitions. Omnibus VII deleted the Annex III entry that had allowed TPO at up to 5% in professional artificial nail systems, which left TPO prohibited. Omnibus VIII introduced the EU's first restriction on hexyl salicylate and changed the entries for silver according to particle form. It also added sodium o-phenylphenate to the preservative entry for o-phenylphenol, set a combined limit for the two, and excluded both from oral products and from uses that may lead to inhalation.&lt;/p&gt;
+
+&lt;h2 style="font-size:1.5em;font-weight:bold;"&gt;Korea and four other markets&lt;/h2&gt;
+
+&lt;p style="line-height:1.7;"&gt;Korea amended its cosmetic safety standards twice in this period, with Notice No. 2025-63 (mostly in force from 3 March 2026) and Notice No. 2026-19 (18 March 2026). Neither notice adds any of the 36. Korea's lists change only when MFDS amends the notice, so an EU classification does not carry over on its own.&lt;/p&gt;
+
+&lt;p style="line-height:1.7;"&gt;Our data covers ten markets. The table compares Korea with four of them.&lt;/p&gt;
+
+&lt;div style="overflow-x:auto;"&gt;
+&lt;table style="border-collapse:collapse;width:100%;"&gt;
+&lt;tr&gt;&lt;th style="border:1px solid #ddd;padding:8px;background:#f5f5f5;"&gt;Market&lt;/th&gt;&lt;th style="border:1px solid #ddd;padding:8px;background:#f5f5f5;"&gt;Also prohibited&lt;/th&gt;&lt;th style="border:1px solid #ddd;padding:8px;background:#f5f5f5;"&gt;Restricted&lt;/th&gt;&lt;th style="border:1px solid #ddd;padding:8px;background:#f5f5f5;"&gt;No entry&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;Korea&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;1 (nitrosamines group)&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;0&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;35&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;China&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;1 (nitrosamines group)&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;0&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;35&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;ASEAN&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;1 (nitrosamines group)&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;1 (TPO)&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;34&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;Japan&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;0&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;0&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;36&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;United States&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;0&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;0&lt;/td&gt;&lt;td style="border:1px solid #ddd;padding:8px;"&gt;36&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+
+&lt;p style="line-height:1.7;"&gt;The counts include 4-nitrosomorpholine where a market prohibits nitrosamines as a group; none of the five lists it by name. ASEAN lists TPO as restricted rather than prohibited. Japan and the United States have no entry for any of the 36.&lt;/p&gt;
+
+&lt;h2 style="font-size:1.5em;font-weight:bold;"&gt;Four cases&lt;/h2&gt;
+
+&lt;p style="line-height:1.7;"&gt;&lt;strong&gt;TPO.&lt;/strong&gt; This photoinitiator is used in UV-cured gel nail products. The EU classified it as toxic for reproduction in category 1B, and from 1 September 2025 it can no longer be used in cosmetics, including the professional nail products that the earlier entry allowed. Brazil and Argentina also prohibit it, ASEAN restricts it, and Korea, China, Japan and the United States have no entry for it. It carries no hazardous-substance designation in K-REACH data.&lt;/p&gt;
+
+&lt;p style="line-height:1.7;"&gt;&lt;strong&gt;N,N-dimethyl-p-toluidine.&lt;/strong&gt; This substance is used in artificial nail products, and in bone cements and dental resins it serves as a polymerization accelerator. CosIng lists its cosmetic function as nail sculpting. It is in our cosmetic ingredient data. Besides the EU, only Brazil and Argentina list it, both as prohibited. In K-REACH data it is designated a hazardous substance, and its GHS classification includes H350, may cause cancer.&lt;/p&gt;
+
+&lt;p style="line-height:1.7;"&gt;&lt;strong&gt;4-Nitrosomorpholine.&lt;/strong&gt; Eight of the ten markets in our data, the EU among them, prohibit nitrosamines as a group; Japan and the United States do not. In Korea the substance falls under that group entry, which makes it the only one of the 36 that Korea's rules cover.&lt;/p&gt;
+
+&lt;p style="line-height:1.7;"&gt;&lt;strong&gt;Hexyl salicylate.&lt;/strong&gt; Until Omnibus VIII, the EU did not regulate this fragrance ingredient. It now sets maximum concentrations by product type, &lt;strong&gt;from 2% in hydroalcoholic fragrances down to 0.001% in toothpaste and mouthwash&lt;/strong&gt;. None of the other nine markets in our data has an entry for it.&lt;/p&gt;
+
+&lt;h2 style="font-size:1.5em;font-weight:bold;"&gt;Where K-REACH comes in&lt;/h2&gt;
+
+&lt;p style="line-height:1.7;"&gt;Korea does regulate many of these substances, but as industrial chemicals. The substances covered by the two regulations' changes correspond to 45 CAS numbers. Of these, &lt;strong&gt;31 are registered in K-REACH data&lt;/strong&gt;. Nine are designated as hazardous substances under Korean chemical law, a category that covers environmental as well as health hazards; for five of the nine, the designation rests on environmental hazard alone. Five are designated for priority control, and none is designated as restricted or prohibited. These designations set duties for manufacturers and importers of chemicals. They do not decide whether a cosmetic may contain the substance.&lt;/p&gt;
+
+&lt;h2 style="font-size:1.5em;font-weight:bold;"&gt;What exporters should check&lt;/h2&gt;
+
+&lt;p style="line-height:1.7;"&gt;For a product made for the Korean market and later sold in the EU, the Korean ingredient lists are not a sufficient check. The 36 Annex II additions apply to every product on the EU market from the application dates, including stock already in distribution. Nail products need a separate review, since TPO and N,N-dimethyl-p-toluidine were both used in them. Fragrance formulas need the hexyl salicylate limits applied by product type.&lt;/p&gt;
+
+&lt;p style="font-size:0.9em;color:#555;"&gt;Data: EU entries from Regulations (EU) 2025/877 and 2026/78, checked against our database in December 2026. CMR categories from Delegated Regulations (EU) 2024/197 and 2024/2564. Korean status checked against the annexes of MFDS Notice No. 2026-19. Status in the other markets from the cosmetic ingredient restriction data compiled by MFDS (data.go.kr dataset 15111772), which may not reflect changes those regulators made afterwards. K-REACH status from Korea Environment Corporation data published on data.go.kr. Ingredient function from CosIng, © European Union, CC BY 4.0.&lt;/p&gt;
+
+&lt;p&gt;Sources&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://eur-lex.europa.eu/eli/reg/2025/877/oj"&gt;Commission Regulation (EU) 2025/877&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://eur-lex.europa.eu/eli/reg/2026/78/oj"&gt;Commission Regulation (EU) 2026/78&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://eur-lex.europa.eu/eli/reg/2009/1223/oj"&gt;Regulation (EC) No 1223/2009, Article 15&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://eur-lex.europa.eu/eli/reg_del/2024/197/oj"&gt;Commission Delegated Regulation (EU) 2024/197&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://eur-lex.europa.eu/eli/reg_del/2024/2564/oj"&gt;Commission Delegated Regulation (EU) 2024/2564&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.law.go.kr/LSW//admRulInfoP.do?admRulSeq=2100000263670&amp;amp;chrClsCd=010201"&gt;MFDS Regulation on Cosmetic Safety Standards (Notice No. 2026-19)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr579_508.pdf"&gt;National Toxicology Program, Technical Report 579: N,N-Dimethyl-p-toluidine&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+</item>
 <item>
 <title>Korea and the EU Both Restrict 535 Cosmetic Ingredients. Where Their Limits Split</title>
 <link>https://www.decodedkorea.org/2026/10/korea-eu-cosmetic-ingredient-limits-compared.html</link>
