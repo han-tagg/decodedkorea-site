@@ -106,7 +106,7 @@
 <tr><td style="padding:8px 10px;border:1px solid #ddd;text-align:left;vertical-align:top;">Citrus Paradisi Fruit Water (Grapefruit)</td><td style="padding:8px 10px;border:1px solid #ddd;text-align:left;vertical-align:top;">8016-20-4</td><td style="padding:8px 10px;border:1px solid #ddd;text-align:left;vertical-align:top;">16 entries</td><td style="padding:8px 10px;border:1px solid #ddd;text-align:left;vertical-align:top;">Oils, grapefruit, no designation</td></tr>
 </tbody></table>
 
-<p style="margin:0 0 18px;line-height:1.7;">These are prohibited or restricted in most of the 10 cosmetic markets. Our data records the restrictions but not the reasoning behind them, so we will not attribute a cause here. What the pattern does show is that whatever triggered these restrictions was visible to cosmetics regulators in eight or nine markets and did not register on any Korean chemical hazard list.</p>
+<p style="margin:0 0 18px;line-height:1.7;">These are prohibited or restricted in most of the 10 cosmetic markets. Our data records the restrictions but not the reasoning behind them, so we will not attribute a cause here. What the pattern does show is that whatever triggered these restrictions was visible to cosmetics regulators in eight or nine markets and did not appear on any Korean chemical hazard list.</p>
 
 <h2 style="margin:32px 0 12px;">The reverse case</h2>
 
@@ -118,17 +118,17 @@
 
 <h2 style="margin:32px 0 12px;">What a null in either column means</h2>
 
-<p style="margin:0 0 18px;line-height:1.7;"><b>Not appearing on the nine lists is not the same as being unregistered.</b> Of the 587, we find 576 present in the existing chemical inventory. They are registered substances that have not been designated toxic, restricted, prohibited, priority control, accident preparedness, persistent, registration-required, CMR or Rotterdam Convention. Inventory presence and hazard designation are different things.</p>
+<p style="margin:0 0 18px;line-height:1.7;"><b>Not appearing on the nine lists is not the same as being absent from Korea's chemical data.</b> Of the 587, we find 576 present in the existing chemical inventory. They are listed substances that have not been designated toxic, restricted, prohibited, priority control, accident preparedness, persistent, registration-required, CMR or Rotterdam Convention. Inventory presence and hazard designation are different things.</p>
 
 <p style="margin:0 0 18px;line-height:1.7;"><b>Our nine flags are not the whole of Korean chemical law.</b> The designations we track come from published lists. Facility-level obligations, volume-triggered registration duties and workplace exposure limits sit in other instruments and other datasets.</p>
 
-<p style="margin:0 0 18px;line-height:1.7;"><b>Counting is ambiguous.</b> Cosmetic regulatory entries are counted as stored rows, and our cosmetic data contains duplicate rows where a single restriction was registered under two source ingredient codes. A substance showing 26 entries is not restricted in 26 places. For market-level counts, distinct markets are the reliable unit.</p>
+<p style="margin:0 0 18px;line-height:1.7;"><b>Counting is ambiguous.</b> Cosmetic regulatory entries are counted as stored rows, and our cosmetic data contains duplicate rows where a single restriction was recorded under two source ingredient codes. A substance showing 26 entries is not restricted in 26 places. For market-level counts, distinct markets are the reliable unit.</p>
 
 <p style="margin:0 0 18px;line-height:1.7;"><b>Matching is a floor.</b> Exact CAS string comparison on both sides. Thirty-four cosmetic records carry a malformed CAS with an extra zero padded into the final segment, traceable to a source data fault; correcting them would add 17 matches. We report the uncorrected figures.</p>
 
 <h2 style="margin:32px 0 12px;">Methodology and sources</h2>
 
-<p style="margin:0 0 18px;line-height:1.7;">Chemical substance data comes from Korea's public data portal, covering K-REACH substance registrations and GHS classifications published by the Ministry of Environment and the National Institute of Chemical Safety. Cosmetic ingredient records were compiled in March 2026. Cosmetic regulatory entries for all 10 markets come from the Ministry of Food and Drug Safety open data on restricted cosmetic ingredients, which MFDS compiles for Korea and nine export markets.</p>
+<p style="margin:0 0 18px;line-height:1.7;">Chemical substance data comes from Korea's public data portal: the Korea Environment Corporation's chemical substance information service, which lists existing chemicals and other notified substances with their regulatory classifications, and GHS classifications published by the National Institute of Chemical Safety. Cosmetic ingredient records were compiled in March 2026. Cosmetic regulatory entries for all 10 markets come from the Ministry of Food and Drug Safety open data on restricted cosmetic ingredients, which MFDS compiles for Korea and nine export markets.</p>
 
 <p style="margin:0 0 18px;line-height:1.7;">Matching used exact CAS string comparison after splitting multi-value fields. Cosmetic records separate multiple CAS numbers with a comma and space. Chemical records use commas, slashes or ampersands inconsistently across 18 rows. No value was altered to force a match.</p>
 
@@ -138,6 +138,7 @@
 
 <p style="margin:0 0 18px;line-height:1.7;">For the underlying data, see <a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api" target="_blank" rel="noopener">K-REACH Chemical Substance</a> and <a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients" target="_blank" rel="noopener">K-Beauty Cosmetic Ingredients</a> on RapidAPI.</p>
 <p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"><em>Updated November 15, 2026:</em> Data source note updated.</p>
+<p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"><em>Updated December 12, 2026:</em> Replaced "registered" with "listed". The underlying data lists chemical substances; it does not record K-REACH registrations.</p>
 <!--body-end-->
 </div>
 <footer class="post-foot">

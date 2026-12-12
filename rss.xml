@@ -6,7 +6,7 @@
 <description>Decoding Korean cosmetic ingredients, chemical regulations, and safety data. Powered by real regulatory databases covering 21,000+ ingredients and 47,000+ chemical substances.</description>
 <language>en</language>
 <atom:link href="https://www.decodedkorea.org/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 12:56:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 03:51:00 +0000</lastBuildDate>
 <item>
 <title>EU Omnibus VII and VIII: 36 Newly Banned Cosmetic Substances and Where Korea Stands</title>
 <link>https://www.decodedkorea.org/2026/12/eu-omnibus-vii-viii-banned-substances-korea.html</link>
@@ -55,13 +55,15 @@
 
 &lt;h2 style="font-size:1.5em;font-weight:bold;"&gt;Where K-REACH comes in&lt;/h2&gt;
 
-&lt;p style="line-height:1.7;"&gt;Korea does regulate many of these substances, but as industrial chemicals. The substances covered by the two regulations' changes correspond to 45 CAS numbers. Of these, &lt;strong&gt;31 are registered in K-REACH data&lt;/strong&gt;. Nine are designated as hazardous substances under Korean chemical law, a category that covers environmental as well as health hazards; for five of the nine, the designation rests on environmental hazard alone. Five are designated for priority control, and none is designated as restricted or prohibited. These designations set duties for manufacturers and importers of chemicals. They do not decide whether a cosmetic may contain the substance.&lt;/p&gt;
+&lt;p style="line-height:1.7;"&gt;Korea does regulate many of these substances, but as industrial chemicals. The substances covered by the two regulations' changes correspond to 45 CAS numbers. Of these, &lt;strong&gt;31 are listed in K-REACH data&lt;/strong&gt;. Nine are designated as hazardous substances under Korean chemical law, a category that covers environmental as well as health hazards; for five of the nine, the designation rests on environmental hazard alone. Five are designated for priority control, and none is designated as restricted or prohibited. These designations set duties for manufacturers and importers of chemicals. They do not decide whether a cosmetic may contain the substance.&lt;/p&gt;
 
 &lt;h2 style="font-size:1.5em;font-weight:bold;"&gt;What exporters should check&lt;/h2&gt;
 
 &lt;p style="line-height:1.7;"&gt;For a product made for the Korean market and later sold in the EU, the Korean ingredient lists are not a sufficient check. The 36 Annex II additions apply to every product on the EU market from the application dates, including stock already in distribution. Nail products need a separate review, since TPO and N,N-dimethyl-p-toluidine were both used in them. Fragrance formulas need the hexyl salicylate limits applied by product type.&lt;/p&gt;
 
 &lt;p style="font-size:0.9em;color:#555;"&gt;Data: EU entries from Regulations (EU) 2025/877 and 2026/78, checked against our database in December 2026. CMR categories from Delegated Regulations (EU) 2024/197 and 2024/2564. Korean status checked against the annexes of MFDS Notice No. 2026-19. Status in the other markets from the cosmetic ingredient restriction data compiled by MFDS (data.go.kr dataset 15111772), which may not reflect changes those regulators made afterwards. K-REACH status from Korea Environment Corporation data published on data.go.kr. Ingredient function from CosIng, © European Union, CC BY 4.0.&lt;/p&gt;
+
+&lt;p style="line-height:1.7; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; "registered" changed to "listed"; the underlying data lists chemical substances rather than K-REACH registrations.&lt;/p&gt;
 
 &lt;p&gt;Sources&lt;/p&gt;
 &lt;ul&gt;
@@ -249,7 +251,7 @@
 <category>K-REACH: Chemical Safety</category>
 <description>&lt;p&gt;Until August 2025, Korean chemical law kept a single list of toxic substances. A mixture became a toxic substance once a listed ingredient reached the concentration set for it. For benzene that cutoff was 85 percent, so gasoline, at roughly 0.7 percent benzene, stayed outside the list. The new rules list benzene for chronic human hazard at 0.1 percent: mixtures with 1 percent or more came under the designation on January 1, 2026, and mixtures with at least 0.1 percent but less than 1 percent, the range that takes in gasoline, follow on January 1, 2028.&lt;/p&gt;
 
-&lt;p&gt;On August 7, 2025, the revised Act on the Registration and Evaluation of Chemicals (K-REACH) replaced that single category with three hazard categories, each with its own concentration threshold for mixtures. We counted every designation in the current public data to see where the substances ended up.&lt;/p&gt;
+&lt;p&gt;On August 7, 2025, the revised Act on Registration and Evaluation of Chemical Substances (K-REACH) replaced that single category with three hazard categories, each with its own concentration threshold for mixtures. We counted every designation in the current public data to see where the substances ended up.&lt;/p&gt;
 
 &lt;h2&gt;What the three categories mean&lt;/h2&gt;
 
@@ -1001,7 +1003,7 @@
 &lt;tr&gt;&lt;td style="padding:8px 10px;border:1px solid #ddd;text-align:left;vertical-align:top;"&gt;Citrus Paradisi Fruit Water (Grapefruit)&lt;/td&gt;&lt;td style="padding:8px 10px;border:1px solid #ddd;text-align:left;vertical-align:top;"&gt;8016-20-4&lt;/td&gt;&lt;td style="padding:8px 10px;border:1px solid #ddd;text-align:left;vertical-align:top;"&gt;16 entries&lt;/td&gt;&lt;td style="padding:8px 10px;border:1px solid #ddd;text-align:left;vertical-align:top;"&gt;Oils, grapefruit, no designation&lt;/td&gt;&lt;/tr&gt;
 &lt;/tbody&gt;&lt;/table&gt;
 
-&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;These are prohibited or restricted in most of the 10 cosmetic markets. Our data records the restrictions but not the reasoning behind them, so we will not attribute a cause here. What the pattern does show is that whatever triggered these restrictions was visible to cosmetics regulators in eight or nine markets and did not register on any Korean chemical hazard list.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;These are prohibited or restricted in most of the 10 cosmetic markets. Our data records the restrictions but not the reasoning behind them, so we will not attribute a cause here. What the pattern does show is that whatever triggered these restrictions was visible to cosmetics regulators in eight or nine markets and did not appear on any Korean chemical hazard list.&lt;/p&gt;
 
 &lt;h2 style="margin:32px 0 12px;"&gt;The reverse case&lt;/h2&gt;
 
@@ -1013,17 +1015,17 @@
 
 &lt;h2 style="margin:32px 0 12px;"&gt;What a null in either column means&lt;/h2&gt;
 
-&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;Not appearing on the nine lists is not the same as being unregistered.&lt;/b&gt; Of the 587, we find 576 present in the existing chemical inventory. They are registered substances that have not been designated toxic, restricted, prohibited, priority control, accident preparedness, persistent, registration-required, CMR or Rotterdam Convention. Inventory presence and hazard designation are different things.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;Not appearing on the nine lists is not the same as being absent from Korea's chemical data.&lt;/b&gt; Of the 587, we find 576 present in the existing chemical inventory. They are listed substances that have not been designated toxic, restricted, prohibited, priority control, accident preparedness, persistent, registration-required, CMR or Rotterdam Convention. Inventory presence and hazard designation are different things.&lt;/p&gt;
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;Our nine flags are not the whole of Korean chemical law.&lt;/b&gt; The designations we track come from published lists. Facility-level obligations, volume-triggered registration duties and workplace exposure limits sit in other instruments and other datasets.&lt;/p&gt;
 
-&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;Counting is ambiguous.&lt;/b&gt; Cosmetic regulatory entries are counted as stored rows, and our cosmetic data contains duplicate rows where a single restriction was registered under two source ingredient codes. A substance showing 26 entries is not restricted in 26 places. For market-level counts, distinct markets are the reliable unit.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;Counting is ambiguous.&lt;/b&gt; Cosmetic regulatory entries are counted as stored rows, and our cosmetic data contains duplicate rows where a single restriction was recorded under two source ingredient codes. A substance showing 26 entries is not restricted in 26 places. For market-level counts, distinct markets are the reliable unit.&lt;/p&gt;
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;Matching is a floor.&lt;/b&gt; Exact CAS string comparison on both sides. Thirty-four cosmetic records carry a malformed CAS with an extra zero padded into the final segment, traceable to a source data fault; correcting them would add 17 matches. We report the uncorrected figures.&lt;/p&gt;
 
 &lt;h2 style="margin:32px 0 12px;"&gt;Methodology and sources&lt;/h2&gt;
 
-&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Chemical substance data comes from Korea's public data portal, covering K-REACH substance registrations and GHS classifications published by the Ministry of Environment and the National Institute of Chemical Safety. Cosmetic ingredient records were compiled in March 2026. Cosmetic regulatory entries for all 10 markets come from the Ministry of Food and Drug Safety open data on restricted cosmetic ingredients, which MFDS compiles for Korea and nine export markets.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Chemical substance data comes from Korea's public data portal: the Korea Environment Corporation's chemical substance information service, which lists existing chemicals and other notified substances with their regulatory classifications, and GHS classifications published by the National Institute of Chemical Safety. Cosmetic ingredient records were compiled in March 2026. Cosmetic regulatory entries for all 10 markets come from the Ministry of Food and Drug Safety open data on restricted cosmetic ingredients, which MFDS compiles for Korea and nine export markets.&lt;/p&gt;
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Matching used exact CAS string comparison after splitting multi-value fields. Cosmetic records separate multiple CAS numbers with a comma and space. Chemical records use commas, slashes or ampersands inconsistently across 18 rows. No value was altered to force a match.&lt;/p&gt;
 
@@ -1033,16 +1035,17 @@
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api" target="_blank" rel="noopener"&gt;K-REACH Chemical Substance&lt;/a&gt; and &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients" target="_blank" rel="noopener"&gt;K-Beauty Cosmetic Ingredients&lt;/a&gt; on RapidAPI.&lt;/p&gt;
 &lt;p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Data source note updated.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Replaced "registered" with "listed". The underlying data lists chemical substances; it does not record K-REACH registrations.&lt;/p&gt;
 </description>
 </item>
 <item>
-<title>3,128 Cosmetic Ingredients Are Also Registered Chemicals. The Two Systems Do Not Always Agree.</title>
+<title>3,128 Cosmetic Ingredients Also Appear in Korea's Chemical Data. The Two Systems Do Not Always Agree.</title>
 <link>https://www.decodedkorea.org/2026/08/cosmetic-ingredients-also-registered-chemicals.html</link>
 <guid isPermaLink="true">https://www.decodedkorea.org/2026/08/cosmetic-ingredients-also-registered-chemicals.html</guid>
 <pubDate>Wed, 12 Aug 2026 12:58:57 +0000</pubDate>
 <category>K-Beauty: Ingredients</category>
 <category>K-REACH: Chemical Safety</category>
-<description>&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;An ingredient list on a cosmetic product is written under one body of law. In Korea that is the Cosmetics Act, administered by the Ministry of Food and Drug Safety. But many of those same substances are also registered under a second body of law, the Act on the Registration and Evaluation of Chemical Substances, known as K-REACH and administered by the Ministry of Environment.&lt;/p&gt;
+<description>&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;An ingredient list on a cosmetic product is written under one body of law. In Korea that is the Cosmetics Act, administered by the Ministry of Food and Drug Safety. But many of those same substances also appear under a second body of law, the Act on Registration and Evaluation of Chemical Substances, known as K-REACH and administered by the Ministry of Climate, Energy and Environment.&lt;/p&gt;
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;The two systems ask different questions. Cosmetics regulation asks whether a substance is safe on skin at a given concentration in a given product type. Chemical regulation asks whether a substance is hazardous to handle, whether it persists in the environment, whether a facility storing it needs an emergency plan.&lt;/p&gt;
 
@@ -1052,7 +1055,7 @@
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Of 21,796 cosmetic ingredients in our database, 8,403 carry a CAS number. Of 47,041 substances in our K-REACH database, 41,674 carry one. Matching on exact CAS produces 3,128 shared identifiers, covering 3,997 cosmetic ingredient records and 3,129 chemical substance records.&lt;/p&gt;
 
-&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;That is 48 percent of the cosmetic ingredients we hold a CAS number for. Roughly half the identifiable cosmetic ingredient universe is also a registered chemical.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;That is 48 percent of the cosmetic ingredients we hold a CAS number for. Roughly half the identifiable cosmetic ingredient universe also appears in Korea's chemical data.&lt;/p&gt;
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Sorting the overlap by whether each system flags the substance gives four groups.&lt;/p&gt;
 
@@ -1138,7 +1141,7 @@
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;A K-REACH flag is not a cosmetic safety warning.&lt;/b&gt; The designations in this analysis are about industrial handling, storage, environmental persistence and worker exposure. Sulfuric acid appearing on an accident preparedness list says nothing about whether a pH-adjusted toner is safe to use. Reading chemical designations as consumer safety signals produces the ingredient panic that better data is supposed to prevent.&lt;/p&gt;
 
-&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;Absence of a flag is not clearance either.&lt;/b&gt; The 587 substances that carry a cosmetic restriction but no K-REACH flag are led by colorants and citrus extracts. They are absent from the nine chemical designation lists we track, but 576 of them do appear in the existing chemical inventory. Not being on a hazard list is not the same as not being registered.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;Absence of a flag is not clearance either.&lt;/b&gt; The 587 substances that carry a cosmetic restriction but no K-REACH flag are led by colorants and citrus extracts. They are absent from the nine chemical designation lists we track, but 576 of them do appear in the existing chemical inventory. Not being on a hazard list is not the same as being absent from Korea's chemical data.&lt;/p&gt;
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;&lt;b&gt;These figures are a floor, not a total.&lt;/b&gt; Matching required an exact CAS string on both sides. Our cosmetic data contains 34 records where the CAS number has a formatting fault, an extra zero padded into the final segment, which we traced to a source data issue. Correcting those adds 17 matches. We have left the raw figures as they are and flagged the gap rather than adjusting the number.&lt;/p&gt;
 
@@ -1146,7 +1149,7 @@
 
 &lt;h2 style="margin:32px 0 12px;"&gt;Methodology and sources&lt;/h2&gt;
 
-&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Cosmetic ingredient records were compiled in March 2026. Cosmetic regulatory entries for all 10 markets come from the Ministry of Food and Drug Safety open data on restricted cosmetic ingredients, which MFDS compiles for Korea and nine export markets. Chemical substance data comes from Korea's public data portal, covering K-REACH substance registrations and GHS classifications published by the Ministry of Environment and the National Institute of Chemical Safety.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Cosmetic ingredient records were compiled in March 2026. Cosmetic regulatory entries for all 10 markets come from the Ministry of Food and Drug Safety open data on restricted cosmetic ingredients, which MFDS compiles for Korea and nine export markets. Chemical substance data comes from Korea's public data portal: the Korea Environment Corporation's chemical substance information service, which lists existing chemicals and other notified substances with their regulatory classifications, and GHS classifications published by the National Institute of Chemical Safety.&lt;/p&gt;
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Matching was done on CAS number with exact string comparison after splitting multi-value fields. Cosmetic records separate multiple CAS numbers with a comma and space. Chemical records use commas, slashes or ampersands inconsistently across 18 rows. No value was altered to force a match.&lt;/p&gt;
 
@@ -1156,6 +1159,7 @@
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients" target="_blank" rel="noopener"&gt;K-Beauty Cosmetic Ingredients&lt;/a&gt; and &lt;a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api" target="_blank" rel="noopener"&gt;K-REACH Chemical Substance&lt;/a&gt; on RapidAPI.&lt;/p&gt;
 &lt;p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; D4 now shows Korea's 8.7% limit under MFDS Notice No. 2025-63, in force since March 3, 2026. Data source note updated.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Replaced "registered" with "listed". The underlying data lists chemical substances; it does not record K-REACH registrations.&lt;/p&gt;
 </description>
 </item>
 <item>
@@ -1301,7 +1305,7 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;We queried the K-REACH database, which holds 47,041 chemical substances, each carrying nine regulatory flags. Searching for the compounds of these four metals returns hundreds of entries, and the pattern of flags tells you something the "toxic heavy metal" label hides: three of the four are dominated by cancer risk, and one is not.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;The four metals by the numbers&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Counting the registered compounds of each metal and their flags:&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Counting the listed compounds of each metal and their flags:&lt;/p&gt;
 &lt;div style="overflow-x: auto; margin: 1.5em 0;"&gt;
 &lt;table style="border-collapse: collapse; width: 100%; font-size: 0.95em;"&gt;
 &lt;thead&gt;
@@ -1321,7 +1325,7 @@
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;/div&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The toxic flag is almost universal — nearly every compound of all four metals carries it. The CMR flag, which marks a substance as carcinogenic, mutagenic, or reprotoxic, is where they split. For lead, cadmium, and arsenic, the majority of registered compounds are flagged CMR. For mercury, almost none are.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The toxic flag is almost universal — nearly every compound of all four metals carries it. The CMR flag, which marks a substance as carcinogenic, mutagenic, or reprotoxic, is where they split. For lead, cadmium, and arsenic, the majority of listed compounds are flagged CMR. For mercury, almost none are.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Three carcinogens and one that isn't&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Arsenic has the highest share, with 77% of its compounds flagged CMR. That fits the wider scientific picture: arsenic and its inorganic compounds are classified as Group 1 human carcinogens by the International Agency for Research on Cancer — the highest certainty category. Cadmium is also a Group 1 carcinogen, and 61% of its compounds carry the flag here. Lead compounds sit at 63%, reflecting lead's classification as a probable carcinogen alongside its other well-documented harms.&lt;/p&gt;
@@ -1337,14 +1341,15 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;A compliance team, a toxicologist, or a public-health program that needs to know "what kind of harm" — not just "how toxic" — reads it directly from the flags. The count of CMR-flagged compounds is a fast proxy for whether a metal's regulatory profile is built around cancer risk or something else. Three of these four are; one is built around persistence and neurotoxicity instead.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What the data does not show&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The counts here are of registered compounds, not of exposure or contamination. A metal with more registered compounds in the database is not necessarily more common in products or the environment — it may simply have more distinct chemical forms on the register. The compound totals also depend on our search by name, which captures entries containing the metal's name; a differently-worded entry could fall outside the count.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The counts here are of listed compounds, not of exposure or contamination. A metal with more listed compounds in the database is not necessarily more common in products or the environment — it may simply have more distinct chemical forms in the data. The compound totals also depend on our search by name, which captures entries containing the metal's name; a differently-worded entry could fall outside the count.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Flag classifications reflect the regulatory notices recorded in the database, and classifications evolve as new toxicological data emerges. The figures reflect the database at the time of writing and should be checked against the current official source before any registration, labeling, or safety decision.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methodology and Sources&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Chemical and regulatory data: K-REACH Chemical Substance database, 47,041 substances, nine regulatory flags per substance. We searched for compounds by metal name (lead, arsenic, cadmium, mercury) and counted the toxic and CMR flags for each group. Cosmetic context is from the K-Beauty Cosmetic Ingredients database.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;External verification: the carcinogen classifications (arsenic and cadmium as IARC Group 1; lead as a probable carcinogen; mercury as a developmental neurotoxin rather than a primary carcinogen) were cross-checked against IARC monographs and published toxicology reviews. The flag counts are taken from the database as shown.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For related chemical analysis, see &lt;a href="https://www.decodedkorea.org/2026/05/kreach-prohibited-substances.html"&gt;47,000 Chemicals in Korea's Database, Only 97 Banned&lt;/a&gt; and &lt;a href="https://www.decodedkorea.org/2026/06/kreach-chemical-substance-api-guide.html"&gt;the K-REACH API guide&lt;/a&gt;. For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api"&gt;K-REACH Chemical Substance on RapidAPI&lt;/a&gt;.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For related chemical analysis, see &lt;a href="https://www.decodedkorea.org/2026/05/kreach-prohibited-substances.html"&gt;47,000 Chemicals in Korea's Database. 97 Are Prohibited Substances&lt;/a&gt; and &lt;a href="https://www.decodedkorea.org/2026/06/kreach-chemical-substance-api-guide.html"&gt;the K-REACH API guide&lt;/a&gt;. For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api"&gt;K-REACH Chemical Substance on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; The substance count now reads 47,041, the number of substances in the K-REACH Chemical Substance database.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Replaced "registered" with "listed". The underlying data lists chemical substances; it does not record K-REACH registrations.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, medical, or safety advice. Chemical classifications change and must be verified against the current official source before use in any registration, SDS, labeling, or compliance decision. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
@@ -1593,7 +1598,7 @@
 <pubDate>Mon, 22 Jun 2026 12:35:21 +0000</pubDate>
 <category>K-REACH: Chemical Safety</category>
 <category>K-REACH: Regulations</category>
-<description>&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;If you handle chemical compliance for products entering Korea, the question is rarely "is this chemical dangerous." It is "how does Korea classify it, is it registered, and does it carry a GHS label requirement." Those answers live in K-REACH — Korea's Act on Registration and Evaluation of Chemical Substances — and in the GHS classifications maintained alongside it.&lt;/p&gt;
+<description>&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;If you handle chemical compliance for products entering Korea, the question is rarely "is this chemical dangerous." It is "how does Korea classify it, is it subject to registration, and does it carry a GHS label requirement." Those answers live in K-REACH — Korea's Act on Registration and Evaluation of Chemical Substances — and in the GHS classifications maintained alongside it.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The K-REACH Chemical Substance API exposes 47,041 substances, each with nine regulatory flags, plus GHS hazard data, through a single JSON interface. Like our cosmetics API, the data is Korean in origin, but the fields a chemical compliance workflow uses — CAS number, English name, the hazard flags, GHS pictogram codes, UN numbers — come back in English or in international standard form. A non-Korean-speaking analyst can run the whole thing.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;This post walks through five real queries and what each one answers.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
@@ -1731,7 +1736,7 @@
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Sources and scope&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The data is collected from Korea's official open-data portal (data.go.kr), drawing on the Ministry of Environment chemical substance and GHS datasets. It covers 47,041 substances with their K-REACH classifications and GHS hazard data. The flags reflect the classification notices recorded for each substance; the original notice references are preserved in the &lt;code&gt;regulations&lt;/code&gt; array for verification.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For how this data turns into analysis, see &lt;a href="https://www.decodedkorea.org/2026/05/kreach-prohibited-substances.html"&gt;47,000 Chemicals in Korea's Database. Only 97 Are Banned&lt;/a&gt; and &lt;a href="https://www.decodedkorea.org/2026/05/kreach-pfas-forever-chemicals.html"&gt;the PFAS analysis&lt;/a&gt;. For cosmetic ingredient data, see our &lt;a href="https://www.decodedkorea.org/2026/06/kbeauty-cosmetic-ingredients-api-guide.html"&gt;K-Beauty API guide&lt;/a&gt;.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For how this data turns into analysis, see &lt;a href="https://www.decodedkorea.org/2026/05/kreach-prohibited-substances.html"&gt;47,000 Chemicals in Korea's Database. 97 Are Prohibited Substances&lt;/a&gt; and &lt;a href="https://www.decodedkorea.org/2026/05/kreach-pfas-forever-chemicals.html"&gt;the PFAS analysis&lt;/a&gt;. For cosmetic ingredient data, see our &lt;a href="https://www.decodedkorea.org/2026/06/kbeauty-cosmetic-ingredients-api-guide.html"&gt;K-Beauty API guide&lt;/a&gt;.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Getting started&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The K-REACH Chemical Substance API is available on &lt;a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api"&gt;RapidAPI&lt;/a&gt;. The free tier covers exploration; higher tiers raise the request volume for bulk classification work.&lt;/p&gt;
@@ -2010,30 +2015,30 @@
 <category>K-REACH: Chemical Safety</category>
 <category>K-REACH: Regulations</category>
 <description>&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;PFAS — per- and polyfluoroalkyl substances, the "forever chemicals" — are the target of the largest chemical restriction in EU history. A proposal to limit more than 10,000 of them at once is moving through the EU system, with a decision expected in 2026. Several US states have already banned them from cosmetics, textiles, and furniture.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea's chemical database, K-REACH, registers 147 PFAS. None carry the "prohibited" flag. Eighteen are classified as persistent organic pollutants. The rest — about 129 — are registered with no hazard classification at all.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea's K-REACH data lists 147 PFAS. Eighteen are designated persistent organic pollutants, which bans or restricts their manufacture, import and use under the Persistent Organic Pollutants Control Act. None carries the separate prohibited-substance designation under K-REACH. The remaining 129 or so carry no hazard classification.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What PFAS are&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;PFAS are a family of synthetic chemicals built around carbon-fluorine bonds, among the strongest in chemistry. That bond is why they resist heat, water, and oil, and why they are used in non-stick coatings, waterproof fabrics, food packaging, and firefighting foam. It is also why they do not break down — they persist in water, soil, and human blood for years. Hence "forever chemicals."&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The class is large. Estimates put it above 10,000 distinct substances. They are not one ingredient with one risk profile; they range from well-studied compounds like PFOS and PFOA to thousands of polymers and precursors that have never been individually assessed.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What Korea flags&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;We searched K-REACH for substances with perfluoro or polyfluoro structures, plus the known identifiers for PFOS and PFOA. The search returned 147 registered substances. Their regulatory flags break down like this:&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;We searched K-REACH for substances with perfluoro or polyfluoro structures, plus the known identifiers for PFOS and PFOA. The search returned 147 substances. Their regulatory flags break down like this:&lt;/p&gt;
 &lt;ul style="line-height: 1.7; margin: 1em 0; padding-left: 2em;"&gt;
-&lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;Prohibited: 0.&lt;/strong&gt; No PFAS in the database carries the outright-prohibited flag.&lt;/li&gt;
-&lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;Persistent organic pollutant: 18.&lt;/strong&gt; The strictest classification Korea applies to any PFAS.&lt;/li&gt;
+&lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;Prohibited: 0.&lt;/strong&gt; No PFAS carries the prohibited-substance designation under K-REACH. That designation is separate from the persistent organic pollutant designation below.&lt;/li&gt;
+&lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;Persistent organic pollutant: 18.&lt;/strong&gt; Under the Persistent Organic Pollutants Control Act, this designation bans or restricts manufacture, import and use. It is the strictest classification Korea applies to any PFAS.&lt;/li&gt;
 &lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;Toxic: 4.&lt;/strong&gt;&lt;/li&gt;
 &lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;Rotterdam Convention (trade-controlled): 1.&lt;/strong&gt;&lt;/li&gt;
 &lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;CMR (carcinogenic, mutagenic, or reprotoxic): 1.&lt;/strong&gt;&lt;/li&gt;
-&lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;No hazard flag: about 129.&lt;/strong&gt; Registered as existing chemicals, nothing more.&lt;/li&gt;
+&lt;li style="margin-bottom: 0.5em;"&gt;&lt;strong&gt;No hazard flag: about 129.&lt;/strong&gt; Listed as existing chemicals, nothing more.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The single most-regulated PFAS in the database is a PFOS salt. It carries five hazard classifications — toxic, persistent organic pollutant, Rotterdam, priority-management, and CMR — more than any other PFAS in the set.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;The 18 trace back to a treaty&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The 18 persistent organic pollutant entries are not a domestic Korean initiative. They align closely with the substances listed under the Stockholm Convention, the global treaty on persistent organic pollutants. Only three PFAS subgroups are listed under that treaty: PFOS, added in 2009; PFOA, added in 2019; and PFHxS, added in 2022 — each "including its salts and related compounds." Korea, as a party to the convention, brings those listings into its own persistent organic pollutant rules, where the parent compounds and their related substances expand to the 18 entries in the database.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;In other words, Korea's PFAS regulation so far is mostly the floor set by international obligation. The 18 flagged substances are the ones a treaty required it to act on. The broader domestic restrictions that the EU and several US states are building — covering thousands of PFAS regardless of treaty status — do not have an equivalent in the Korean data.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;In other words, Korea's restrictions on PFAS as substances so far match the floor set by international obligation. Korea also monitors PFOA, PFOS and PFHxS in drinking water and wastewater, and its food-contact rules bar the PFAS banned under the persistent organic pollutant law, but both build on the same treaty-listed groups. The broader restrictions that the EU and several US states are building, covering thousands of PFAS regardless of treaty status, have no equivalent in Korean chemical law.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;PFOS, classified over a decade&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The PFOS salt's classifications did not arrive at once. They accumulated over more than ten years. It entered the database as a registered existing chemical in 2014. A carcinogenic-mutagenic-reprotoxic flag followed in 2018, priority-management status in 2022, persistent-organic-pollutant classification in 2023, and a human-health hazard listing in 2025.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The PFOS salt's classifications did not arrive at once. They accumulated over more than ten years. It was listed as an existing chemical in 2014. A carcinogenic-mutagenic-reprotoxic flag followed in 2018, priority-management status in 2022, persistent-organic-pollutant classification in 2023, and a human-health hazard listing in 2025.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The pattern is incremental tightening on a single, well-documented substance, rather than a sweep across the class. The most recent step — the 2025 human-health listing — shows the regulatory attention is still active, and still moving substance by substance.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Two regulatory philosophies&lt;/h2&gt;
@@ -2043,16 +2048,18 @@
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What the data does not show&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;K-REACH records regulatory classification, not contamination or exposure. The database does not say whether any of these 147 substances are present in Korean products, water, or food, or at what levels.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The 147 figure is also a function of how we searched. PFAS definitions vary between regulators — some count only specific carbon-chain lengths, others include any fluorinated structure — so a different definition would return a different count. Our search used perfluoro and polyfluoro name patterns plus known PFOS and PFOA identifiers. It is a close approximation of the PFAS registered in K-REACH, not an official inventory.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The 147 figure is also a function of how we searched. PFAS definitions vary between regulators — some count only specific carbon-chain lengths, others include any fluorinated structure — so a different definition would return a different count. Our search used perfluoro and polyfluoro name patterns plus known PFOS and PFOA identifiers. It is a close approximation of the PFAS listed in K-REACH data, not an official inventory.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Regulations also change. The EU proposal is still in evaluation, and Korea's most recent PFAS classification dates to 2025. Both numbers — 10,000 and 18 — are snapshots of a moving target.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methodology and Sources&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Chemical and regulatory data: K-REACH Chemical Substance database, covering 47,041 substances, with nine regulatory flags per substance.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;PFAS identification: substances whose English names contain "perfluoro" or "polyfluoro," plus substances matching known PFOS and PFOA identifiers. This returned 147 substances. Flag counts and regulatory classifications were read directly from the database.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;International context: EU universal PFAS restriction proposal (ECHA, updated August 2025); Stockholm Convention listings for PFOS (2009), PFOA (2019), and PFHxS (2022); US state-level restrictions effective 2024–2025. Korean classification years were drawn from the regulatory notices recorded in the database.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For Korea's broader banned-substance list, see our earlier post: &lt;a href="https://www.decodedkorea.org/2026/05/kreach-prohibited-substances.html"&gt;47,000 Chemicals in Korea's Database. Only 97 Are Banned.&lt;/a&gt;&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korean PFAS measures outside the database: the Korean government's policy briefing on PFAS management (korea.kr) and MFDS standards for food utensils, containers and packaging.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For Korea's broader banned-substance list, see our earlier post: &lt;a href="https://www.decodedkorea.org/2026/05/kreach-prohibited-substances.html"&gt;47,000 Chemicals in Korea's Database. 97 Are Prohibited Substances.&lt;/a&gt;&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api"&gt;K-REACH Chemical Substance API&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; The substance count in the data note now reads 47,041, the number of substances in the K-REACH Chemical Substance database.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Explained that the 18 persistent organic pollutant designations ban or restrict manufacture, import and use under a separate law, added Korea's PFAS monitoring and food-contact measures, and replaced "registered" with "listed", since the data lists substances rather than K-REACH registrations.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Chemical regulations change and vary by market, and PFAS rules in particular are evolving quickly. Anyone making compliance decisions should consult the current text of the relevant regulation and a qualified professional. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
@@ -2697,14 +2704,14 @@
 &lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>47,000 Chemicals in Korea's Database. Only 97 Are Banned</title>
+<title>47,000 Chemicals in Korea's Database. 97 Are Prohibited Substances.</title>
 <link>https://www.decodedkorea.org/2026/05/kreach-prohibited-substances.html</link>
 <guid isPermaLink="true">https://www.decodedkorea.org/2026/05/kreach-prohibited-substances.html</guid>
 <pubDate>Wed, 13 May 2026 14:33:39 +0000</pubDate>
 <category>K-REACH: Chemical Safety</category>
 <category>K-REACH: Regulations</category>
-<description>&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea's chemical substance management system, K-REACH, tracks over 47,000 registered substances. Each one carries up to 9 regulatory flags — toxic, restricted, prohibited, priority management, CMR, accident preparedness, registration required, persistent organic pollutant, and Rotterdam Convention.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Of those 47,000+, only 97 carry the "prohibited" flag. That is 0.2% of the database. These are substances where handling itself is banned in Korea — manufacturing, import, and use are all prohibited.&lt;/p&gt;
+<description>&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea's K-REACH data lists over 47,000 chemical substances. Each one carries up to 9 regulatory flags — toxic, restricted, prohibited, priority management, CMR, accident preparedness, registration required, persistent organic pollutant, and Rotterdam Convention.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Of those 47,000+, only 97 carry the "prohibited" flag. That flag marks substances banned for all uses under K-REACH. Substances designated as persistent organic pollutants face separate bans or restrictions under the Persistent Organic Pollutants Control Act, so the 97 are not the only chemicals Korea keeps off the market. That is 0.2% of the database. These are substances where handling itself is banned in Korea — manufacturing, import, and use are all prohibited.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;We pulled the full list to see what Korea considers dangerous enough to ban entirely.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What the 97 look like&lt;/h2&gt;
@@ -2822,16 +2829,17 @@
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What the 97 have in common&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;&lt;strong&gt;Most are legacy chemicals.&lt;/strong&gt; The majority were developed and used decades ago — 1950s pesticides, 1970s flame retardants, industrial chemicals from before modern toxicology standards existed. Few substances developed after 2000 appear on this list.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;&lt;strong&gt;International consensus drives the list.&lt;/strong&gt; 48 of the 97 are Rotterdam Convention substances, and 15 are persistent organic pollutants under the Stockholm Convention (with some overlap between the two). Korea's prohibited list is not a unilateral decision — it reflects global scientific and regulatory consensus.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;&lt;strong&gt;The list is short.&lt;/strong&gt; 97 out of 47,000+ is a very small number. Korea's regulatory approach is not to ban broadly but to reserve outright prohibition for the most dangerous substances with no acceptable use case. The rest of the database is managed through restrictions, concentration limits, registration requirements, and monitoring.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;&lt;strong&gt;The list is short.&lt;/strong&gt; 97 out of 47,000+ is a very small number. Under K-REACH, Korea's approach is not to ban broadly but to reserve outright prohibition for the most dangerous substances with no acceptable use case. The rest of the database is managed through restrictions, concentration limits, registration requirements, and monitoring.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;The full list&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;All 97 prohibited substances are queryable through the K-REACH API. For the full dataset of 47,000+ substances with all 9 regulatory flags, see &lt;a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api"&gt;K-REACH Chemical Substance API on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For context on how these 9 flags work and which substances carry the most classifications, see our earlier analysis: &lt;a href="https://www.decodedkorea.org/2026/04/kreach-most-classified-substances.html"&gt;We Ranked 47,000 Chemicals in Korea's Database. Only 3 Hit the Top.&lt;/a&gt;&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methodology and Sources&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Data was retrieved from a database of 47,000+ chemical substances registered under Korea's K-REACH (Act on Registration, Evaluation, etc. of Chemical Substances). The database was collected via the Korea Environment Corporation's public data API on data.go.kr.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Data was retrieved from a database of 47,000+ chemical substances listed in Korea's K-REACH data (Act on Registration and Evaluation of Chemical Substances). The database was collected via the Korea Environment Corporation's public data API on data.go.kr.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;"Prohibited" refers to substances with the is_prohibited flag set to 1 in the database, indicating that handling (manufacturing, import, use) is banned under Korean law. The 9 regulatory flag categories are: toxic, restricted, prohibited, priority management, CMR, accident preparedness, registration required, persistent organic pollutant, and Rotterdam Convention.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The K-REACH database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-reach-chemical-substance-api"&gt;K-REACH Chemical Substance API on RapidAPI&lt;/a&gt;. For cosmetic ingredient regulatory data across 10 countries, see &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients API&lt;/a&gt;.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Retitled the post and noted that persistent organic pollutants face separate bans or restrictions under another law, so the 97 prohibited substances are not the only chemicals Korea keeps off the market. Also replaced "registered" with "listed"; the underlying data lists chemical substances rather than K-REACH registrations.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Chemical regulations change frequently — always verify current status against official sources before making business or compliance decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
@@ -3812,7 +3820,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;Canada&lt;/td&gt;
-&lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;No data in our database&lt;/td&gt;
+&lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;No entry on Health Canada's Hotlist&lt;/td&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;—&lt;/td&gt;
 &lt;/tr&gt;
 &lt;/tbody&gt;
@@ -3840,7 +3848,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;Korea&lt;/td&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;Restricted&lt;/td&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;0.4% single / 0.8% mixed&lt;/td&gt;
-&lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;—&lt;/td&gt;
+&lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;Warning label on leave-on products for children under 3: not for the nappy area&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;Japan&lt;/td&gt;
@@ -3886,13 +3894,13 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;Canada&lt;/td&gt;
-&lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;No data in our database&lt;/td&gt;
+&lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;No entry on Health Canada's Hotlist&lt;/td&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;—&lt;/td&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;—&lt;/td&gt;
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;&lt;/div&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The EU lowered the limit for Propylparaben and Butylparaben from 0.4% to 0.14% in 2014, and added a restriction for products used on the nappy area of children under 3. Taiwan, ASEAN, Brazil, and Argentina adopted similar limits. Korea and Japan kept the original, higher limits.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The EU lowered the limit for Propylparaben and Butylparaben from 0.4% to 0.14% in 2014, and added a restriction for products used on the nappy area of children under 3. Taiwan, ASEAN, Brazil, and Argentina adopted similar limits. Korea and Japan kept the original, higher limits. Korea does require a warning on leave-on products for children under 3 that contain propyl-, butyl-, isopropyl- or isobutylparaben: not for use on the nappy area.&lt;/p&gt;
 &lt;h3 style="margin-top: 1.5em; margin-bottom: 0.5em; font-size: 1.2em; font-weight: bold;"&gt;Isopropylparaben and Isobutylparaben — banned in some markets, legal in others&lt;/h3&gt;
 &lt;div style="overflow-x: auto; margin: 1em 0;"&gt;&lt;table style="border-collapse: collapse; width: auto; max-width: 100%; margin: 1em 0; font-size: 0.95em;"&gt;
 &lt;thead&gt;
@@ -3940,7 +3948,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;Canada&lt;/td&gt;
-&lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;No data in our database&lt;/td&gt;
+&lt;td style="border: 1px solid #ddd; padding: 8px 12px; white-space: nowrap;"&gt;No entry on Health Canada's Hotlist&lt;/td&gt;
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;&lt;/div&gt;
@@ -4050,7 +4058,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;/tbody&gt;
 &lt;/table&gt;&lt;/div&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;*China: propyl and butyl each capped at 0.14% when used in mixed paraben formulations. "—" = no specific regulation or no data in our database.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;All 0.4% values represent the single-use limit; the mixed-use limit is typically 0.8% when multiple parabens are combined. Japan's 1.0% is a total limit for all parabens regardless of type. All concentrations are expressed as acid equivalents. The US FDA does not set paraben-specific concentration limits for cosmetics. Canada data is not available in our database.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;All 0.4% values represent the single-use limit; the mixed-use limit is typically 0.8% when multiple parabens are combined. Japan's 1.0% is a total limit for all parabens regardless of type. EU and Korean limits are expressed as acid. Japan's 1.0% is the combined weight of paraben esters and their sodium salts, so the figures are not directly comparable. The US FDA does not set paraben-specific concentration limits for cosmetics. Health Canada's Cosmetic Ingredient Hotlist has no paraben entry.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;The short version&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Parabens are not banned. The two most common parabens (Methylparaben and Ethylparaben) are legal in every market we checked and have no known safety concerns at regulated concentrations.&lt;/p&gt;
@@ -4059,8 +4067,10 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methodology and Sources&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Regulatory data was retrieved from a database of 21,796 cosmetic ingredients with regulatory records spanning 10 countries: EU, Korea, Japan, China, Taiwan, ASEAN, Brazil, Argentina, the US, and Canada. The database contains regulatory entries for 22 paraben variants including salt forms.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korean warning-label requirement: MFDS regulation on precautions for cosmetic use and allergen labeling. Japan: MHLW Standards for Cosmetics (Notification No. 331 of 2000). Canada: Health Canada Cosmetic Ingredient Hotlist, checked in December 2026.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;US regulatory context is based on the FDA's official page on parabens in cosmetics and the Cosmetic Ingredient Review (CIR) safety assessments. The 2004 breast tissue study referenced is Darbre et al. (2004), published in the Journal of Applied Toxicology. EU regulatory changes are based on Commission Regulations 358/2014 and 1004/2014.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Added Korea's warning-label requirement for children's products, clarified how Japan's limit is expressed, and replaced "no data" for Canada with the result of a check against Health Canada's Hotlist.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
@@ -4353,7 +4363,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 <category>K-REACH: Regulations</category>
 <description>&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Most people do not think about chemical regulations until something goes wrong. A product recall, a news headline about contaminated toys, a warning label on a can of paint.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;But chemical regulations are not just about factory accidents and industrial waste. Some of the most heavily regulated substances in Korea are found in products that people encounter every day — furniture, paint, batteries, jewelry, and cleaning products.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea manages chemical substances through K-REACH (Act on Registration, Evaluation, etc. of Chemical Substances), one of the most detailed chemical regulation frameworks in Asia. Unlike systems that classify a substance as simply "banned" or "allowed," K-REACH assigns substances to multiple regulatory categories simultaneously. A single chemical can be classified as toxic, restricted, subject to accident preparedness requirements, and flagged as a CMR substance.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea manages chemical substances through K-REACH (Act on Registration and Evaluation of Chemical Substances), one of the most detailed chemical regulation frameworks in Asia. Unlike systems that classify a substance as simply "banned" or "allowed," K-REACH assigns substances to multiple regulatory categories simultaneously. A single chemical can be classified as toxic, restricted, subject to accident preparedness requirements, and flagged as a CMR substance.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;We looked up five chemicals that are present in everyday products and checked their actual K-REACH classifications using structured regulatory data.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;How K-REACH classifies chemicals&lt;/h2&gt;
