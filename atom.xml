@@ -5,7 +5,7 @@
 <subtitle>Decoding Korean cosmetic ingredients, chemical regulations, and safety data. Powered by real regulatory databases covering 21,000+ ingredients and 47,000+ chemical substances.</subtitle>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/"/>
 <link rel="self" type="application/atom+xml" href="https://www.decodedkorea.org/atom.xml"/>
-<updated>2027-01-01T16:03:34Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <author><name>Decoded Korea</name></author>
 <entry>
 <id>https://www.decodedkorea.org/2026/12/triphenyl-phosphate-nail-polish-eu-ban-korea.html</id>
@@ -1458,7 +1458,7 @@
 <title>319 Ingredients Are Restricted Somewhere but Not in Korea's Data. Korea Isn't the Strictest Market.</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/07/korea-regulatory-gaps-319-ingredients.html"/>
 <published>2026-07-23T16:36:29.811Z</published>
-<updated>2026-11-15T10:00:00Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
 <summary>Korea has a reputation for strict cosmetic rules. We found 319 ingredients regulated in other markets but not in Korea's data.</summary>
@@ -1527,7 +1527,7 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The comparison also depends on how each market publishes its rules. Markets that regulate through positive lists, or that fold ingredients into category-wide rules rather than individual entries, can appear to have fewer solo entries than their actual scrutiny warrants. And regulations change constantly. These counts reflect our database at the time of writing.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methodology and Sources&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Ingredient and regulatory data: K-Beauty Cosmetic Ingredients database, 21,796 ingredients across 10 markets — the EU, Korea, Japan, China, Taiwan, ASEAN, Brazil, Argentina, Canada, and the US. For each ingredient with at least one regulatory entry, we counted the markets holding an entry and identified those with an entry in some markets but not Korea (319), those with a Korea-only entry (22), and the count of solo-regulated ingredients per market.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Ingredient and regulatory data: K-Beauty Cosmetic Ingredients database, 21,796 ingredients across 10 markets (the EU, Korea, Japan, China, Taiwan, ASEAN, Brazil, Argentina, Canada and the US). For each ingredient with at least one regulatory entry, we counted the markets holding an entry and identified those with an entry in some markets but not Korea (319), those with a Korea-only entry (22), and the count of solo-regulated ingredients per market.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;"Regulated" here means the presence of an ingredient-level entry — a prohibition, concentration limit, or product-type restriction — in our structured data. It does not capture every labeling requirement or general legal provision, so a blank for one market is an absence of a matching structured entry, not proof that the market does not address the substance at all.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For how these systems differ on individual ingredients, see &lt;a href="https://www.decodedkorea.org/2026/04/banned-in-europe-legal-in-korea.html"&gt;Banned in Europe, Legal in Korea&lt;/a&gt; and &lt;a href="https://www.decodedkorea.org/2026/05/cosmetic-restrictions-10-countries-ranked.html"&gt;our 10-country restriction count&lt;/a&gt;. For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Limonene has been removed from the Korea-only examples because it also carries an EU Annex III entry, and hydrolyzed hair keratin now reads prohibited in six markets and restricted in a seventh.&lt;/p&gt;
@@ -1539,19 +1539,19 @@
 </entry>
 <entry>
 <id>https://www.decodedkorea.org/2026/07/preservatives-regulation-summer-10-countries.html</id>
-<title>Summer Spoils Your Skincare. The Preservatives That Stop It Are Among the Most Regulated Ingredients in Cosmetics.</title>
+<title>How 10 Markets Regulate the Preservatives in Skincare</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/07/preservatives-regulation-summer-10-countries.html"/>
 <published>2026-07-19T06:14:31.715Z</published>
-<updated>2027-01-01T16:03:34Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
 <category term="Skincare Basics"/>
 <summary>Skincare needs preservatives, and most markets limit them. We compared the rules for MIT, phenoxyethanol, benzoic and sorbic acid across 10 markets.</summary>
 <content type="html">&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Skincare can spoil, and summer brings the conditions that make it more likely. The FDA says some microorganisms may grow faster in warm or damp storage and that the preservatives in a product may break down. Injuries from contaminated cosmetics are not common, but they can be serious.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Preservatives help prevent that, and they are closely regulated. We queried our database of 21,796 ingredients across 10 markets, pulled the major preservatives and checked the rules against the official texts. Most markets set a maximum concentration for each of them, and some also limit the types of products they can be used in.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Preservatives help prevent contamination, and they are closely regulated. We queried our database of 21,796 ingredients across 10 markets, pulled the major preservatives and checked the rules against the official texts. Most markets set a maximum concentration for each of them, and some also limit the types of products they can be used in.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methylisothiazolinone: restricted in nine markets&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Methylisothiazolinone, also called MIT or MI, is regulated in &lt;strong&gt;nine of the ten markets&lt;/strong&gt;. The US is the exception. Six of the nine allow it only in rinse-off products and only up to &lt;strong&gt;0.0015%&lt;/strong&gt;, and Argentina adopted the same rule in 2022.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Methylisothiazolinone, also called MIT or MI, is regulated in &lt;strong&gt;nine of the ten markets&lt;/strong&gt;, all except the US. Six of the nine allow it only in rinse-off products and only up to &lt;strong&gt;0.0015%&lt;/strong&gt;, and Argentina adopted the same rule in 2022.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The EU tightened its rules in two steps because of contact allergies. The limit used to be 0.01%. The EU's scientific committee found that level not safe and said no safe level had been shown for leave-on products, so MIT has been banned in leave-on products since February 12, 2017. For rinse-off products the committee considered 0.0015% safe. That limit has applied to new products since January 27, 2018 and to all products since April 27, 2018.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea, Taiwan, Canada, ASEAN and Brazil have the same rule as the EU. Japan and China allow more. Japan allows 0.01% in products that are not used on mucous membranes, including leave-on products. China allows 0.01% until January 1, 2028, when its limit drops to 0.0015% in rinse-off products only. The 3:1 mixture of methylchloroisothiazolinone (MCI) and MIT is limited to 0.0015% in rinse-off products in the EU, Korea, China, Taiwan, Canada, ASEAN and Brazil.&lt;/p&gt;
 &lt;div style="overflow-x: auto; margin: 1.5em 0;"&gt;
@@ -1583,7 +1583,7 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Phenoxyethanol is limited to &lt;strong&gt;1.0%&lt;/strong&gt; in the EU, Korea, China, Japan, Taiwan, ASEAN, Brazil and Argentina. The EU's scientific committee reviewed it in 2016 and considered it safe as a preservative at up to 1.0%. The US and Canada have no entry for it in our data.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Benzoic acid and sorbic acid&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Benzoic acid and sorbic acid both occur in nature. Benzoic acid is found in cranberries, prunes and cinnamon, and sorbic acid was first obtained from the berries of the rowan tree. That does not exempt them from regulation.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Benzoic acid and sorbic acid both occur in nature. Benzoic acid is found in cranberries, prunes and cinnamon, and sorbic acid was first obtained from the berries of the rowan tree.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Sorbic acid is limited to &lt;strong&gt;0.6%&lt;/strong&gt; (as acid) in the EU, Korea, China, Taiwan, ASEAN, Brazil and Argentina, and to 0.5% in Japan. The limit for benzoic acid depends on the product. In the EU, Taiwan, ASEAN, Brazil and Argentina it is 2.5% in rinse-off products, 1.7% in oral products and 0.5% in leave-on products. Korea allows 0.5%, or 2.5% in rinse-off products. China allows 0.5% as a preservative, and Japan 0.2%. A substance used to preserve a product has to meet the same kind of concentration limit whether its origin is natural or synthetic.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;The formaldehyde releasers and triclosan&lt;/h2&gt;
@@ -1591,16 +1591,16 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Triclosan is limited to &lt;strong&gt;0.3%&lt;/strong&gt; in eight markets and 0.1% in Japan. The EU, Korea, China, Taiwan, ASEAN, Brazil and Argentina allow it only in listed product types, and Argentina does not allow it in antibacterial soaps and body washes.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Storage and formulation&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;A bathroom in July is the kind of warm, damp place the FDA describes. Its advice is to store products the way the manufacturer says, keep the containers clean, wash your hands before use and never add water.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;A bathroom in summer is often warm and damp. The FDA's advice is to store products the way the manufacturer says, keep the containers clean, wash your hands before use and never add water.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;A formulator has to work within a limit for each of these preservatives. MIT is allowed only in rinse-off products in most markets. Most markets cap phenoxyethanol at 1.0%, sorbic acid at 0.6% and benzoic acid at 0.5% in leave-on products. DMDM hydantoin is capped at 0.6% in seven markets, and seven markets allow triclosan only in listed product types.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;A "preservative-free" claim does not by itself make a product safer.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What the data does not show&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Our database records the concentration limits and product-type conditions for each preservative, not the full clinical reasoning behind them or the exact wording of every national annex. Some markets regulate through positive lists (a preservative is allowed only if it appears on the list, at the stated limit). The US relies more on post-market oversight than on concentration limits, so it appears less often in this comparison.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Our database records the concentration limits and product-type conditions for each preservative and does not include the full clinical reasoning behind them or the exact wording of every national annex. Some markets regulate through positive lists (a preservative is allowed only if it appears on the list, at the stated limit). The US relies more on post-market oversight than on concentration limits, so it appears less often in this comparison.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Limits also change. The EU tightened its MIT rules between 2016 and 2018, and China will lower its MIT limit on January 1, 2028. The figures here were checked against the official texts in January 2027 and should be checked again before any formulation decision.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methodology and Sources&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Ingredient and regulatory data: K-Beauty Cosmetic Ingredients database, 21,796 ingredients across 10 markets — the EU, Korea, Japan, China, Taiwan, ASEAN, Brazil, Argentina, Canada, and the US. We searched for preservative ingredients by INCI name (isothiazolinones, phenoxyethanol, benzoic and sorbic acids and their salts, formaldehyde-releasers, triclosan, and related entries) and counted the markets regulating each.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Ingredient and regulatory data: K-Beauty Cosmetic Ingredients database, 21,796 ingredients across 10 markets (the EU, Korea, Japan, China, Taiwan, ASEAN, Brazil, Argentina, Canada and the US). We searched for preservative ingredients by INCI name (isothiazolinones, phenoxyethanol, benzoic and sorbic acids and their salts, formaldehyde-releasers, triclosan, and related entries) and counted the markets regulating each.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;External verification: the EU MIT restrictions (leave-on ban effective February 2017 under Regulation 2016/1198; rinse-off limit of 0.0015% under Regulation 2017/1224) were cross-checked against those regulations and SCCS opinions. The limits for the other markets and preservatives were checked against Annex V of Regulation (EC) No 1223/2009, MFDS Notice No. 2026-19, China's Safety and Technical Standards for Cosmetics (2015) and NMPA Announcement No. 6 of 2026, Japan's Standards for Cosmetics, Taiwan's preservative list, Annex VI of the ASEAN Cosmetic Directive, Health Canada's Cosmetic Ingredient Hotlist, Brazil's RDC 528/2021 and Argentina's ANMAT Dispositions 2709/2022 and 13832/2016. The storage advice is based on the FDA's page on microbiological safety.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For related ingredient families, see &lt;a href="https://www.decodedkorea.org/2026/04/parabens-banned-10-country-check.html"&gt;our paraben comparison&lt;/a&gt; and &lt;a href="https://www.decodedkorea.org/2026/07/exfoliating-acids-bha-aha-pha-regulation.html"&gt;the exfoliating-acid analysis&lt;/a&gt;. For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated January 2, 2027:&lt;/em&gt; The MIT table now covers all ten markets, including China's new limit from January 1, 2028. The phenoxyethanol, sorbic acid and benzoic acid limits in Japan, Taiwan and ASEAN and the product rules for triclosan are added.&lt;/p&gt;
@@ -1612,10 +1612,10 @@
 </entry>
 <entry>
 <id>https://www.decodedkorea.org/2026/07/exfoliating-acids-bha-aha-pha-regulation.html</id>
-<title>Salicylic Acid Is Restricted in 9 Markets. Glycolic Acid in 5. Both Are Exfoliating Acids.</title>
+<title>Salicylic Acid Is Restricted in 9 of 10 Markets and Glycolic Acid in 5</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/07/exfoliating-acids-bha-aha-pha-regulation.html"/>
 <published>2026-07-04T03:53:28.944Z</published>
-<updated>2027-01-01T16:03:34Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
 <category term="Skincare Basics"/>
@@ -1681,15 +1681,14 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Taiwan sets a minimum pH of 3.5 for most products and no concentration limit, and it requires label warnings that include the use of sunscreen. ASEAN allows up to 10% at pH 3.5 or higher in skin products for general use, 10% to 20% in professional products and more than 20% only for use by a medical practitioner. Its sunburn alert is required from 2.5% when the product has no sunscreen. China limits AHAs to &lt;strong&gt;6%&lt;/strong&gt; in total, calculated as acid, and requires pH 3.5 or higher except in rinse-off hair products. Argentina has limited them to &lt;strong&gt;10%&lt;/strong&gt; at pH 3.5 or higher since 1999.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;The PHAs: an entry only in Canada&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;In our data, gluconolactone and lactobionic acid have an entry only in Canada. Health Canada did not write a separate rule for them. Its 2024 update says that polyhydroxy acids and bionic acids with alpha hydroxyl groups belong to the alpha-hydroxy acid entry, so the same concentration and pH conditions apply.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;PHAs are sold as the gentle alternative to AHAs. Canada's rules put them in the same category with the same limits.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;In our data, gluconolactone and lactobionic acid have an entry only in Canada. Health Canada's 2024 update says that polyhydroxy acids and bionic acids with alpha hydroxyl groups belong to the alpha-hydroxy acid entry, so the same concentration and pH conditions apply.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Why the rules differ&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Salicylic acid is a salicylate, the same family as aspirin, and the EU's scientific committee says children are more sensitive than adults to salicylate poisoning. In 2025 the committee found the current EU limits not safe for children aged 3 to 10 when several product types are used together. For a single product type it found them safe, except in body lotion. The EU also classifies salicylic acid as a Category 2 reproductive toxicant. A substance in that category may be used in cosmetics only if the committee has evaluated it and found it safe.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;AHAs can make the skin more sensitive to UV light. Canada, Taiwan, ASEAN, China and Korea require a sun warning or sunscreen advice on the label of many AHA products. In the US, the FDA has recommended a sunburn alert since 2005.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What this means in practice&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For a formulator or regulatory team, the acid family determines the compliance work. A salicylic acid product has to be checked against nine entries, and seven of those markets also restrict it in products for children. A PHA product has to meet the AHA conditions in Canada.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For a formulator or regulatory team, the acid family determines the compliance work. A salicylic acid product has to be checked against nine entries, and seven of those markets also restrict it in products for children. An AHA product needs a pH check for Canada, Taiwan, ASEAN, China and Argentina, a concentration check for all of them except Taiwan, and label warnings in Korea. A PHA product has to meet the AHA conditions in Canada.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For a consumer reading labels, the percentage on the front of a salicylic acid product is a number that nine of our ten markets limit. For an AHA product the pH matters as well, because all five markets that restrict AHAs set a minimum pH.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What the data does not show&lt;/h2&gt;
@@ -1697,7 +1696,7 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Concentration limits also change. The SCCS issued a new opinion on salicylic acid and children's exposure in 2025, and Canada rewrote its AHA entry as recently as 2024. The numbers here were checked against the official texts in January 2027.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methodology and Sources&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Ingredient and regulatory data: K-Beauty Cosmetic Ingredients database, 21,796 ingredients across 10 markets — the EU, Korea, Japan, China, Taiwan, ASEAN, Brazil, Argentina, Canada, and the US. We searched for exfoliating-acid ingredients by INCI name (glycolic, lactic, salicylic, mandelic, malic, tartaric, gluconolactone, lactobionic, and related entries) and reviewed each match, excluding non-exfoliating relatives such as thioglycolic acid (a perm ingredient) and polymer forms.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Ingredient and regulatory data: K-Beauty Cosmetic Ingredients database, 21,796 ingredients across 10 markets (the EU, Korea, Japan, China, Taiwan, ASEAN, Brazil, Argentina, Canada and the US). We searched for exfoliating-acid ingredients by INCI name (glycolic, lactic, salicylic, mandelic, malic, tartaric, gluconolactone, lactobionic, and related entries) and reviewed each match, excluding non-exfoliating relatives such as thioglycolic acid (a perm ingredient) and polymer forms.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;External verification: the EU salicylic acid limits were checked against Annexes III and V of Regulation (EC) No 1223/2009 and the 2025 SCCS opinion on children's exposure. The Canadian conditions were checked against Health Canada's Cosmetic Ingredient Hotlist and its 2024 amendments. Korea: MFDS Notices No. 2026-19 and No. 2026-56. China: Safety and Technical Standards for Cosmetics (2015) and NMPA Announcement No. 6 of 2026. Japan: Standards for Cosmetics. Taiwan: the restricted ingredient and preservative lists. ASEAN: Annexes III and VI of the Cosmetic Directive. Brazil: RDC 1.029/2026, RDC 528/2021 and Anvisa Technical Opinion No. 7. Argentina: ANMAT Dispositions 5930/99, 2709/2022 and 2599/2026.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For related ingredient families, see &lt;a href="https://www.decodedkorea.org/2026/05/retinoids-beyond-retinol-regulation.html"&gt;our retinoid analysis&lt;/a&gt; and &lt;a href="https://www.decodedkorea.org/2026/04/parabens-banned-10-country-check.html"&gt;the paraben comparison&lt;/a&gt;. For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated January 2, 2027:&lt;/em&gt; The salicylic acid limits and age rules are listed market by market. The AHA section now covers China's 6% limit, Argentina's 10% limit, the recommendation of Brazil's regulator and Korea's label warnings.&lt;/p&gt;
@@ -2324,7 +2323,7 @@
 <title>More Than Half of Korean Sunscreens Are Now SPF 50+ and PA++++</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/05/korean-sunscreen-pa-rating-data.html"/>
 <published>2026-05-19T13:34:31.596Z</published>
-<updated>2026-05-19T13:34:31.598Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
 <category term="Skincare Basics"/>
@@ -2514,20 +2513,21 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Sunscreen products were identified by the presence of SPF values or the sunscreen effect flag. PA ratings are recorded as integer values: 0 = no PA rating measured, 1 = PA+, 2 = PA++, 3 = PA+++, 4 = PA++++. SPF 50+ was identified using the condition: spf IN ('50+','SPF50+','50') OR CAST(spf AS INTEGER) &amp;gt;= 50.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;2026 data is partial (January through early May) and is not used for year-over-year comparisons.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
+&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;
+</content>
 </entry>
 <entry>
 <id>https://www.decodedkorea.org/2026/05/eu-fragrance-allergens-80-labeling.html</id>
-<title>The EU Now Requires Labeling for More Than 80 Fragrance Allergens. Korea Requires 25.</title>
+<title>Fragrance Allergen Labeling: More Than 80 in the EU, 25 in Korea</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/05/eu-fragrance-allergens-80-labeling.html"/>
 <published>2026-05-16T11:37:24.829Z</published>
-<updated>2027-01-01T16:03:34Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
 <category term="Skincare Basics"/>
-<summary>The EU list of fragrance allergens that must be named on labels grew from 24 to 81 entries. Canada follows it. Korea and Brazil each list 25.</summary>
+<summary>The EU list of fragrance allergens that must be named on labels grew from 24 to 81 entries. Canada uses the same list, and Korea and Brazil each list 25.</summary>
 <content type="html">&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The fragrance in a perfume or a scented moisturizer is a blend of ingredients, and a label can show it as a single word: "Parfum" or "Fragrance."&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;In the EU, Korea, Canada, Brazil and Argentina, the label also has to name certain allergens in that blend.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;EU Regulation 2023/1545, published in July 2023, made the EU list longer. It had 24 allergens before, and &lt;strong&gt;81 entries&lt;/strong&gt; in Annex III of the EU Cosmetics Regulation carry the labeling rule today. New products have had to follow it since August 1, 2026. Products placed on the market before that date can be sold with the old label until July 31, 2028.&lt;/p&gt;
@@ -2558,7 +2558,7 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The regulation is based on a 2012 opinion by the EU's Scientific Committee on Consumer Safety (SCCS), which identified 56 additional fragrance substances that cause allergic contact dermatitis in humans.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What the ten markets require&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;&lt;strong&gt;Five of the ten markets&lt;/strong&gt; we track have a labeling rule for fragrance allergens: the EU, Korea, Canada, Brazil and Argentina. All five use the same thresholds, 0.001% in leave-on products and 0.01% in rinse-off products. The lists differ in length.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;&lt;strong&gt;Five of the ten markets&lt;/strong&gt; we track have a labeling rule for fragrance allergens: the EU, Korea, Canada, Brazil and Argentina. All five use the same thresholds, 0.001% in leave-on products and 0.01% in rinse-off products, but their lists differ in length.&lt;/p&gt;
 &lt;h3 style="margin-top: 1.5em; margin-bottom: 0.5em; font-size: 1.2em; font-weight: bold;"&gt;Labeling rules by market&lt;/h3&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The rules as of January 2027:&lt;/p&gt;
 &lt;div style="overflow-x: auto; margin: 1em 0;"&gt;&lt;table style="border-collapse: collapse; width: auto; max-width: 100%; margin: 1em 0; font-size: 0.95em;"&gt;
@@ -2668,10 +2668,10 @@
 &lt;/table&gt;&lt;/div&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;*Argentina adopted the 1.0% and 0.02% maximums and the Lilial ban in May 2026. They take effect after all Mercosur members adopt them.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The EU maximums for Citral and Benzyl Salicylate started on January 1, 2027. The main limits by product type are in &lt;a href="https://www.decodedkorea.org/2026/12/triphenyl-phosphate-nail-polish-eu-ban-korea.html"&gt;our post on the same regulation&lt;/a&gt;.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Benzyl Alcohol is regulated twice. As a preservative it is limited to &lt;strong&gt;1.0%&lt;/strong&gt; in seven of our ten markets. As a fragrance allergen it has to be named on labels in the EU, Korea, Canada, Brazil and Argentina.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Benzyl Alcohol is limited to &lt;strong&gt;1.0%&lt;/strong&gt; as a preservative in seven of our ten markets, and the EU, Korea, Canada, Brazil and Argentina also require it to be named on labels as a fragrance allergen.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Butylphenyl Methylpropional, commonly known as Lilial, was banned by the EU in March 2022 because of its classification as a reproductive toxicant. ASEAN followed with its own ban. Brazil banned it in June 2026 and gave products already registered until December 2027, and Argentina adopted the same ban in May 2026. China's ban starts on January 1, 2028. Korea has limited it to 0.14% since March 3, 2026 and lists it among the allergens to name. We found no entry for it in Japan, Taiwan, the US or Canada.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What about Korea?&lt;/h2&gt;
+&lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Korea's rules on fragrance ingredients&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Under MFDS labeling rules in force since January 1, 2020, products must label certain fragrance allergens at the same thresholds as the EU (0.001% leave-on, 0.01% rinse-off) when they are used as fragrance components.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea's list has &lt;strong&gt;25 substances&lt;/strong&gt;, so it does not cover everything on the EU's longer list.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korea also has a condition on Limonene. It is banned only when its peroxide value exceeds 20 mmol/L, which happens when the ingredient oxidizes. The EU and Brazil use the same limit, and so does the list Argentina adopted in May 2026.&lt;/p&gt;
@@ -2867,7 +2867,7 @@
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; The Lilial rows now show Korea's 0.14% limit under MFDS Notice No. 2025-63, in force since March 3, 2026. Korea's fragrance allergen labeling rules are set by MFDS and cover 25 substances.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated January 2, 2027:&lt;/em&gt; The labeling section and the tables now cover Korea, Canada, Brazil and Argentina as well as the EU. The EU maximums for citral and benzyl salicylate that started on January 1, 2027 are included, and the Lilial rows show Brazil's ban and China's ban from January 1, 2028.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
 </entry>
@@ -3020,7 +3020,7 @@
 <title>Your 20% Vitamin C Serum Has No Concentration Limit. In Any Country.</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/05/vitamin-c-regulation-10-countries.html"/>
 <published>2026-05-11T11:59:00Z</published>
-<updated>2026-05-19T13:46:58.094Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
 <category term="Skincare Basics"/>
@@ -3340,16 +3340,17 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Regulatory data was retrieved from a database of 21,796 cosmetic ingredients with regulatory records spanning 10 countries. The database contains 76 ingredients with "Ascorbic" or "Ascorbyl" in their INCI names. Of these, only 6 have any regulatory entries, and most of those entries are unrelated to vitamin C safety.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
+&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;
+</content>
 </entry>
 <entry>
 <id>https://www.decodedkorea.org/2026/05/sulfates-dangerous-10-country-check.html</id>
 <title>Are Sulfates Dangerous? We Checked 10 Countries.</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/05/sulfates-dangerous-10-country-check.html"/>
 <published>2026-05-06T14:56:00Z</published>
-<updated>2026-05-19T13:52:05.860Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="Skincare Basics"/>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
@@ -3567,16 +3568,17 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Regulatory data was retrieved from a database of 21,796 cosmetic ingredients with regulatory records spanning 10 countries: EU, Korea, Japan, China, Taiwan, ASEAN, Brazil, Argentina, the US, and Canada. The database contains entries for 16 sulfate variants with "Lauryl Sulfate" or "Laureth Sulfate" in their INCI names.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
+&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;
+</content>
 </entry>
 <entry>
 <id>https://www.decodedkorea.org/2026/05/retinol-regulation-10-countries.html</id>
 <title>Retinol Had No Limits in Most Countries Until the EU Set Them in 2024</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/05/retinol-regulation-10-countries.html"/>
 <published>2026-05-03T15:46:00Z</published>
-<updated>2026-05-19T13:51:52.807Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
 <category term="Skincare Basics"/>
@@ -3751,16 +3753,17 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The Medik8 reformulation is reported by BeautyMatter (August 2025).&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
+&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;
+</content>
 </entry>
 <entry>
 <id>https://www.decodedkorea.org/2026/04/korean-sunscreen-spf-50-plus-data.html</id>
 <title>Why 7 Out of 10 Korean Sunscreens Are SPF 50+</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/04/korean-sunscreen-spf-50-plus-data.html"/>
 <published>2026-04-30T15:03:00Z</published>
-<updated>2026-05-19T13:51:33.810Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Regulations"/>
 <category term="Skincare Basics"/>
 <summary>We analyzed 189,692 Korean cosmetic filings. In 2025, 69% of registered sunscreens were SPF 50+. The data behind the trend.</summary>
@@ -3918,20 +3921,21 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;PA distribution figures represent total filings across all years where PA data is recorded. Company filing counts cover 2023 onwards and include only the parent company name as registered in the database.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Regulatory comparison data was cross-referenced against a database of 21,796 cosmetic ingredients with regulatory records spanning 10 countries. The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
+&lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;
+</content>
 </entry>
 <entry>
 <id>https://www.decodedkorea.org/2026/04/parabens-banned-10-country-check.html</id>
-<title>Are Parabens Really Banned? We Checked 10 Countries.</title>
+<title>Are Parabens Banned? The Rules in 10 Markets</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/04/parabens-banned-10-country-check.html"/>
 <published>2026-04-27T14:06:00Z</published>
-<updated>2027-01-01T16:03:34Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="Skincare Basics"/>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
-<summary>"Paraben-free" is everywhere. But are parabens actually banned? We checked regulatory data across 10 countries. Not one bans all parabens.</summary>
+<summary>Eight of the ten markets we checked limit methylparaben and ethylparaben, and five ban isopropylparaben and isobutylparaben.</summary>
 <content type="html">&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;"Paraben-free" is a familiar claim on skincare packaging, from drugstore moisturizers to K-Beauty toners. It suggests that parabens are something to avoid.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;We checked the rules in ten markets. None of them bans all parabens.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
@@ -4140,7 +4144,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What "paraben-free" means&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;When a product says "paraben-free," it means the product does not contain any member of the paraben family, including Methylparaben, which is permitted in every market we track.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;A paraben-free formula may rely on other preservatives, such as Phenoxyethanol, Sodium Benzoate or Potassium Sorbate. Those have limits too. Phenoxyethanol, for example, is limited to &lt;strong&gt;1.0%&lt;/strong&gt; in eight of the ten markets.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The "paraben-free" label does not mean the product is safer. It only says that the product contains no parabens.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;A "paraben-free" claim does not by itself make a product safer.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;A 10-country summary&lt;/h2&gt;
 &lt;div style="overflow-x: auto; margin: 1em 0;"&gt;&lt;table style="border-collapse: collapse; width: auto; max-width: 100%; margin: 1em 0; font-size: 0.95em;"&gt;
@@ -4256,7 +4260,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Added Korea's warning-label requirement for children's products, clarified how Japan's limit is expressed, and replaced "no data" for Canada with the result of a check against Health Canada's Hotlist.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated January 2, 2027:&lt;/em&gt; The limits for propylparaben and butylparaben now show which markets count the two together and which count each one. The safety section gives the latest SCCS, FDA and CIR conclusions by substance.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
 </entry>
@@ -4484,7 +4488,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 <title>What "77%" and "96%" Actually Mean on K-Beauty Labels</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/04/kbeauty-percentage-labels-explained.html"/>
 <published>2026-04-21T13:50:00Z</published>
-<updated>2026-11-15T10:00:00Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="Skincare Basics"/>
 <category term="K-Beauty: Ingredients"/>
 <summary>What "96%" and "77%" on K-Beauty labels actually measure — and why ingredient lists change between Korean and US packaging.</summary>
@@ -4538,7 +4542,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Korea's oxybenzone limit now reads 2.4%, or 5% in products for the face, hands and lips, under MFDS Notice No. 2025-63, in force since March 3, 2026.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
 </entry>
@@ -4864,7 +4868,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 <title>The Ingredients Behind K-Beauty's Biggest Hits in 2024–2025</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/04/kbeauty-trending-ingredients-2024-2025.html"/>
 <published>2026-04-18T11:28:00Z</published>
-<updated>2026-11-15T10:00:00Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="Skincare Basics"/>
 <category term="K-Beauty: Ingredients"/>
 <summary>Five ingredients dominated K-Beauty in 2024-2025. What they do, where they came from, and their regulatory status across 10 countries.</summary>
@@ -5050,7 +5054,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Since publication, FDA Final Administrative Order OTC000039 added bemotrizinol (Tinosorb S) to the US sunscreen monograph at up to 6%, effective August 9, 2026.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
 </entry>
@@ -5059,7 +5063,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 <title>How to Read a K-Beauty Ingredient List: 5 Products from Korea's Bestseller Charts</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/04/how-to-read-kbeauty-ingredient-list.html"/>
 <published>2026-04-17T18:14:00Z</published>
-<updated>2026-11-15T10:00:00Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="Skincare Basics"/>
 <category term="K-Beauty: Ingredients"/>
 <summary>Ingredient lists of 5 top K-Beauty products, decoded. What order means, what each ingredient does, and why one cannot be sold in the US.</summary>
@@ -5254,7 +5258,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Since publication, FDA Final Administrative Order OTC000039 added bemotrizinol (Tinosorb S) to the US sunscreen monograph at up to 6%, effective August 9, 2026.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
 </entry>
@@ -5263,7 +5267,7 @@ The EU's Scientific Committee on Consumer Safety (SCCS) concluded that retinol i
 <title>Sunscreen UV Filters: A 10-Country Comparison</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/04/uv-filters-10-country-comparison.html"/>
 <published>2026-04-16T11:54:00Z</published>
-<updated>2026-11-15T10:00:00Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
 <category term="Skincare Basics"/>
@@ -5903,7 +5907,7 @@ The FDA has not approved a new chemical UV filter since 1999. The list of 16 app
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The database is available as an API at &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients"&gt;K-Beauty Cosmetic Ingredients on RapidAPI&lt;/a&gt;.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Korea's oxybenzone limit now reads 2.4%, or 5% in products for the face, hands and lips, under MFDS Notice No. 2025-63, in force since March 3, 2026. Since publication, FDA Final Administrative Order OTC000039 added bemotrizinol (Tinosorb S) to the US sunscreen monograph at up to 6%, effective August 9, 2026; the US entries above describe the list before that order.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
 </entry>
@@ -5912,7 +5916,7 @@ The FDA has not approved a new chemical UV filter since 1999. The list of 16 app
 <title>Banned in Europe, Legal in Korea: 5 Ingredients That Split Global Regulators</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/04/banned-in-europe-legal-in-korea.html"/>
 <published>2026-04-14T16:07:00Z</published>
-<updated>2026-12-12T08:10:00Z</updated>
+<updated>2027-01-01T16:16:05Z</updated>
 <category term="K-Beauty: Regulations"/>
 <category term="K-Beauty: Ingredients"/>
 <summary>Five cosmetic ingredients banned in the EU but legal in Korea. We compare regulations across 10 countries using real data.</summary>
@@ -6241,7 +6245,7 @@ Korea allows colloidal silver in cosmetic products as a restricted ingredient.&l
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Korea's status for D4 and Lilial now shows the concentration limits set by MFDS Notice No. 2025-63 (8.7% and 0.14%, in force since March 3, 2026). Several descriptions of the EU rules and their legal grounds have been corrected to match the official ECHA and EUR-Lex texts. Since publication, Commission Regulation (EU) 2026/78 has changed the EU entries for silver from May 1, 2026: the nano and massive forms are prohibited, and silver powder is allowed at up to 0.2% as a colorant (CI 77820) in lip products and eye shadow and at up to 0.05% in toothpaste and mouthwash. Data source note updated.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Data source note updated.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
-&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently — always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+&lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change frequently, so always verify current status against official sources before making business or personal decisions. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;p style="line-height: 1.7; margin: 2em 0; font-style: italic; color: #666; text-align: center;"&gt;&lt;em&gt;Decoded Korea publishes data-driven analysis of Korean cosmetic ingredients, chemical regulations, and safety data.&lt;/em&gt;&lt;/p&gt;</content>
 </entry>
