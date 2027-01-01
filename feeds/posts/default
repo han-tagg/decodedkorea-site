@@ -5,7 +5,7 @@
 <subtitle>Decoding Korean cosmetic ingredients, chemical regulations, and safety data. Powered by real regulatory databases covering 21,000+ ingredients and 47,000+ chemical substances.</subtitle>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/"/>
 <link rel="self" type="application/atom+xml" href="https://www.decodedkorea.org/atom.xml"/>
-<updated>2027-01-01T11:34:00Z</updated>
+<updated>2027-01-01T13:33:00Z</updated>
 <author><name>Decoded Korea</name></author>
 <entry>
 <id>https://www.decodedkorea.org/2026/12/triphenyl-phosphate-nail-polish-eu-ban-korea.html</id>
@@ -1862,12 +1862,12 @@
 <title>What's Inside the K-Beauty Cosmetic Ingredients API: 4 Queries That Show You the Data</title>
 <link rel="alternate" type="text/html" href="https://www.decodedkorea.org/2026/06/kbeauty-cosmetic-ingredients-api-guide.html"/>
 <published>2026-06-15T12:14:07.285Z</published>
-<updated>2026-12-12T08:10:00Z</updated>
+<updated>2027-01-01T13:33:00Z</updated>
 <category term="K-Beauty: Ingredients"/>
 <category term="K-Beauty: Regulations"/>
-<summary>The K-Beauty API exposes 21,796 cosmetic ingredients with regulations across 10 markets. We show you 4 real queries with live API responses.</summary>
+<summary>The K-Beauty API exposes 21,692 cosmetic ingredients with regulations across 10 markets. We show you 4 real queries with live API responses.</summary>
 <content type="html">&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Korean cosmetic regulatory data is hard to work with for three reasons. It is written in Korean. It is spread across the regulator, MFDS, which sets the rules, and a separate ingredient dictionary for names and classifications. And what looks like a single restriction on paper is often three different texts in three different formats: a Korean notice, an English-translated CosIng entry, and a proviso note in the ingredient dictionary.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The K-Beauty Cosmetic Ingredients API is the version of that data we wish we had had when we started. It exposes 21,796 ingredients with their regulatory status across 10 markets — the EU, Korea, ASEAN, China, Japan, Taiwan, Brazil, Argentina, Canada, and the US — through a single, consistent JSON interface. The Korean source text is preserved in the payload, but the fields most regulatory workflows depend on come back in English or numeric form. The 19 posts we have published on this blog are all built on this same database, in English.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The K-Beauty Cosmetic Ingredients API is the version of that data we wish we had had when we started. It exposes 21,692 ingredients with their regulatory status across 10 markets — the EU, Korea, ASEAN, China, Japan, Taiwan, Brazil, Argentina, Canada, and the US — through a single, consistent JSON interface. The Korean source text is preserved in the payload, but the fields most regulatory workflows depend on come back in English or numeric form. The 19 posts we have published on this blog are all built on this same database, in English.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;This post walks through what the API actually returns, with real responses, and the questions each one answers.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;What is in the database&lt;/h2&gt;
@@ -1877,17 +1877,22 @@
 {
   "success": true,
   "data": {
-    "total_ingredients": 21796,
+    "total_ingredients": 21692,
     "by_regulation_status": {
-      "Not Listed": 20301,
-      "Prohibited": 172,
-      "Restricted": 1046,
-      "Restricted / Prohibited": 277
+      "Not Listed": 20318,
+      "Prohibited": 116,
+      "Restricted": 927,
+      "Restricted / Prohibited": 331
     },
-    "api_version": "3.1.0"
+    "api_version": "3.7.1",
+    "market_data_basis": {
+      "KR": { "basis": "mfds_with_corrections", "checked_against_official_on": "2026-11-05" },
+      "CN": { "basis": "mfds_compiled", "checked_against_official_on": null },
+      ...
+    }
   }
 }&lt;/code&gt;&lt;/pre&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Of the 21,796 ingredients, 1,495 are subject to at least one regulation somewhere in the 10-market set. Across those markets, the database holds about 30,000 individual regulatory entries — every country-level prohibition, concentration limit and product-category restriction, linked back to the ingredient it applies to. The status labels themselves (&lt;code&gt;Not Listed&lt;/code&gt;, &lt;code&gt;Prohibited&lt;/code&gt;, &lt;code&gt;Restricted&lt;/code&gt;) are returned in English.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Of the 21,692 ingredients, 1,374 have a status other than Not Listed, which is calculated from all 10 markets. Across those markets, the database holds more than 31,000 individual regulatory entries. About 6,900 of them belong to ingredients in the dictionary, and those are the ones the regulations endpoint returns. The status labels themselves (&lt;code&gt;Not Listed&lt;/code&gt;, &lt;code&gt;Prohibited&lt;/code&gt;, &lt;code&gt;Restricted&lt;/code&gt;) are returned in English.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Scenario 1: Look up an ingredient by INCI name&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The most common starting point. Given an INCI name, return the ingredient's identifiers, purposes, regulatory status, and Korean MFDS classification. The annotations below the Korean fields are added here for explanation — they are not part of the response.&lt;/p&gt;
@@ -1933,7 +1938,7 @@
     { "country": "아르헨티나 (Argentina)", ... }
   ]
 }&lt;/code&gt;&lt;/pre&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Eight markets restrict methylparaben; Canada and the US do not. For the markets that publish in English — the EU (CosIng), ASEAN, China, and Brazil — the &lt;code&gt;limit_condition&lt;/code&gt; field contains the original English regulatory text alongside a Korean translation. For Korea, Japan, Taiwan, and Argentina, the local-language text is preserved with a Korean translation. A summary of the numerical limits, extracted from the response:&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Eight markets restrict methylparaben; Canada and the US do not. The language of the &lt;code&gt;limit_condition&lt;/code&gt; field depends on the market. EU, ASEAN, Canadian and US entries usually have English text with a Korean translation. Brazilian and Argentine entries have Portuguese or English with a Korean translation, and Taiwanese entries have Chinese with a Korean translation. Korean and Chinese entries are in Korean, and so are the Japanese ones, some of which keep the Japanese text. A summary of the numerical limits, extracted from the response:&lt;/p&gt;
 &lt;div style="overflow-x: auto; margin: 1.5em 0;"&gt;
 &lt;table style="border-collapse: collapse; width: 100%; font-size: 0.95em;"&gt;
 &lt;thead&gt;
@@ -1951,7 +1956,7 @@
 &lt;tr style="border-bottom: 1px solid #ddd;"&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;Argentina&lt;/td&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;0.4%&lt;/td&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;0.8%&lt;/td&gt;&lt;/tr&gt;
 &lt;tr style="border-bottom: 1px solid #ddd;"&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;China&lt;/td&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;0.4%&lt;/td&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;0.8% *&lt;/td&gt;&lt;/tr&gt;
 &lt;tr style="border-bottom: 1px solid #ddd;"&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;Taiwan&lt;/td&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;0.4%&lt;/td&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;0.8%&lt;/td&gt;&lt;/tr&gt;
-&lt;tr style="border-bottom: 1px solid #ddd;"&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;Japan&lt;/td&gt;&lt;td style="padding: 0.5em 0.8em;" colspan="2"&gt;1.0% total parabens per 100 g&lt;/td&gt;&lt;/tr&gt;
+&lt;tr style="border-bottom: 1px solid #ddd;"&gt;&lt;td style="padding: 0.5em 0.8em;"&gt;Japan&lt;/td&gt;&lt;td style="padding: 0.5em 0.8em;" colspan="2"&gt;1.0 g per 100 g, all parabens combined&lt;/td&gt;&lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;/div&gt;
@@ -1994,11 +1999,11 @@
     ...
   ]
 }&lt;/code&gt;&lt;/pre&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;22 paraben variants in one response, each with its current status in English. Combined with scenario 2, the workflow is: get the family, take the codes, pull each one's 10-market regulatory picture. That is the pipeline behind every "we counted X across 10 countries" post on this blog — all written in English, from this data.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;22 paraben variants in one response on ULTRA or MEGA (PRO returns up to 20 per search), each with its current status in English. Combined with scenario 2, the workflow is: get the family, take the codes, pull each one's 10-market regulatory picture. That is the pipeline behind every "we counted X across 10 countries" post on this blog — all written in English, from this data.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Working in English&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Most of what a regulatory workflow needs comes back English or numeric: the INCI name, CAS number, EC number, functions (&lt;code&gt;purposes&lt;/code&gt;), &lt;code&gt;regulation_status&lt;/code&gt;, and &lt;code&gt;limit_value&lt;/code&gt;, plus the original English regulatory text for markets that publish in English. The Korean-only fields — &lt;code&gt;kr_name&lt;/code&gt;, &lt;code&gt;old_name&lt;/code&gt;, &lt;code&gt;origin_definition&lt;/code&gt;, &lt;code&gt;mfds_classification&lt;/code&gt;, and the full Korean notice text — are preserved verbatim so a Korean-speaking analyst can verify against the MFDS source, but they are not required to compare an ingredient's status across markets.&lt;/p&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;In practice, a non-Korean-speaking analyst can run the full workflow — look up an ingredient, read its status, pull its limits across 10 markets, and compare — without reading a word of Korean.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Without Korean, an analyst can look up an ingredient, read its status, see which markets regulate it, and read most of the conditions for the EU, ASEAN, Canada and the US. In &lt;code&gt;regulate_type&lt;/code&gt;, 금지 means prohibited and 제한 means restricted. The conditions for Korea and China need a translation.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Sources, updates, and how it is checked&lt;/h2&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Every response carries its source attribution in the payload. Since API version 3.7.0 it reads:&lt;/p&gt;
@@ -2017,11 +2022,12 @@
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;For chemical substance data outside the cosmetic scope — chemical substances in Korea's K-REACH data, GHS classifications, and persistent organic pollutant flags — we maintain a separate K-REACH API, which we will cover in a follow-up post.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Methodology and Sources&lt;/h2&gt;
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The responses in scenarios 1, 3 and 4 and the data_source example were retrieved from the live K-Beauty Cosmetic Ingredients API (version 3.7.0) on December 12, 2026; the stats response and scenario 2 are from version 3.1.0, as first published. JSON payloads have been abbreviated for readability, and English annotations after &lt;code&gt;//&lt;/code&gt; were added for explanation — they are not part of the API output. Full &lt;code&gt;limit_condition&lt;/code&gt; text fields, containing the original English and Korean regulatory language, run to several hundred characters per entry and are not shown in full.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The responses in scenarios 1, 3 and 4 and the data_source example were retrieved from the live K-Beauty Cosmetic Ingredients API (version 3.7.0) on December 12, 2026; the stats response is from version 3.7.1 (January 2027), and scenario 2 is from version 3.1.0, as first published. JSON payloads have been abbreviated for readability, and English annotations after &lt;code&gt;//&lt;/code&gt; were added for explanation — they are not part of the API output. Full &lt;code&gt;limit_condition&lt;/code&gt; text fields, containing the original English and Korean regulatory language, run to several hundred characters per entry and are not shown in full.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;Underlying data: ingredient records from MFDS (data.go.kr dataset 15111774) and the European Commission CosIng database (&amp;copy; European Union, CC BY 4.0), and the restriction data MFDS compiles for Korea and nine export markets, with corrections from the official legal texts for Korea, the EU and the US.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The methylparaben EU limits (0.4% single, 0.8% mixture, Annex V entry 12) were cross-checked against the SCCS final opinion of December 15, 2023 and Commission Regulation (EU) 1004/2014. Korea and the other markets' figures are taken from the API response as shown.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; The source description and the data_source example now match the current API attribution, which credits MFDS compiled data for all 10 markets and marks corrections taken from official legal texts.&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Data source note updated. Response examples updated for v3.7.0.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated January 1, 2027:&lt;/em&gt; The stats example and ingredient counts now match API version 3.7.1, and the note on the language of each market's entries is updated.&lt;/p&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
 &lt;div style="background-color: #f9f9f9; border-left: 3px solid #999; padding: 1em 1.5em; margin: 2em 0; font-size: 0.9em; color: #555;"&gt;&lt;p style="margin: 0; line-height: 1.6;"&gt;&lt;strong&gt;Important Notice:&lt;/strong&gt; This article is for informational purposes only. It is not legal, regulatory, or medical advice. Cosmetic regulations change and vary by market. API responses reflect the database at the time of retrieval and should be verified against the current text of the relevant regulation before use in any compliance or formulation decision. For full terms, see our &lt;a href="https://www.decodedkorea.org/p/disclaimer.html"&gt;Disclaimer&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
 &lt;hr style="margin: 2em 0; border: 0; border-top: 1px solid #ddd;" /&gt;
