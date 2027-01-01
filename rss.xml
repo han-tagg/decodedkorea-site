@@ -6,7 +6,7 @@
 <description>Decoding Korean cosmetic ingredients, chemical regulations, and safety data. Powered by real regulatory databases covering 21,000+ ingredients and 47,000+ chemical substances.</description>
 <language>en</language>
 <atom:link href="https://www.decodedkorea.org/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 16:50:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:34:00 +0000</lastBuildDate>
 <item>
 <title>Triphenyl Phosphate in Nail Polish: Banned in the EU From 2027, Not on Korea's Cosmetic Lists</title>
 <link>https://www.decodedkorea.org/2026/12/triphenyl-phosphate-nail-polish-eu-ban-korea.html</link>
@@ -211,7 +211,7 @@
 
 &lt;h2 style="margin-top: 2em; margin-bottom: 0.5em; font-size: 1.5em; font-weight: bold;"&gt;Allowed in Korea, prohibited in the EU&lt;/h2&gt;
 
-&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The data has 43 ingredients with a Korean limit and an EU prohibition entry. For 29 of them the EU prohibition is conditional: 25 are banned only when used as a substance in hair dye products, and the rest depend on formaldehyde release, nano form, fragrance use or furocoumarin content. That leaves 14 ingredients the EU bans without conditions. One is rh-Oligopeptide-1, covered in our &lt;a href="https://www.decodedkorea.org/2026/10/egf-rh-sh-oligopeptide-1-regulation.html"&gt;post on EGF&lt;/a&gt;, and one, Zinc Borate, is linked on the Korean side through a group entry we have not been able to confirm applies to it. The other twelve form nine entries, and all nine sit in Annex 2 of the Korean regulation, the list of ingredients allowed with restrictions. None of them appears in Annex 1, the Korean list of prohibited ingredients.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0;"&gt;The data has 41 ingredients with a Korean limit and an EU prohibition entry. For 27 of them the EU prohibition is conditional: 25 are banned only when used as a substance in hair dye products, one only in nano form and one only when used as a fragrance ingredient. That leaves 14 ingredients the EU bans without conditions. One is rh-Oligopeptide-1, covered in our &lt;a href="https://www.decodedkorea.org/2026/10/egf-rh-sh-oligopeptide-1-regulation.html"&gt;post on EGF&lt;/a&gt;, and one, Zinc Borate, is linked on the Korean side through a group entry we have not been able to confirm applies to it. The other twelve form nine entries, and all nine sit in Annex 2 of the Korean regulation, the list of ingredients allowed with restrictions. None of them appears in Annex 1, the Korean list of prohibited ingredients.&lt;/p&gt;
 
 &lt;div style="overflow-x: auto; margin: 1.5em 0;"&gt;
 &lt;table style="border-collapse: collapse; width: auto; max-width: 100%; font-size: 0.95em;"&gt;
@@ -305,6 +305,7 @@
 &lt;p style="line-height: 1.7; margin: 0.3em 0; font-size: 0.9em;"&gt;&lt;a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0358"&gt;Regulation (EU) No 358/2014&lt;/a&gt;, &lt;a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0831"&gt;Regulation (EU) 2019/831&lt;/a&gt;, &lt;a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1966"&gt;Regulation (EU) 2019/1966&lt;/a&gt;, &lt;a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R1902"&gt;Regulation (EU) 2021/1902&lt;/a&gt;, &lt;a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996"&gt;Regulation (EU) 2024/996&lt;/a&gt;, &lt;a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0078"&gt;Regulation (EU) 2026/78&lt;/a&gt;&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 0.3em 0; font-size: 0.9em;"&gt;CosIng: &lt;a href="https://ec.europa.eu/growth/tools-databases/cosing/details/92337"&gt;Isobutylparaben&lt;/a&gt;, &lt;a href="https://ec.europa.eu/growth/tools-databases/cosing/details/92336"&gt;Isopropylparaben&lt;/a&gt;, &lt;a href="https://ec.europa.eu/growth/tools-databases/cosing/details/100284"&gt;Zinc Pyrithione&lt;/a&gt;, &lt;a href="https://ec.europa.eu/growth/tools-databases/cosing/details/104246"&gt;4-Methylbenzylidene Camphor&lt;/a&gt;, &lt;a href="https://ec.europa.eu/growth/tools-databases/cosing/details/97782"&gt;Quaternium-15&lt;/a&gt;, &lt;a href="https://ec.europa.eu/growth/tools-databases/cosing/details/28786"&gt;Chlorophene&lt;/a&gt;, &lt;a href="https://ec.europa.eu/growth/tools-databases/cosing/details/97932"&gt;perborates&lt;/a&gt;, &lt;a href="https://ec.europa.eu/growth/tools-databases/cosing/details/97717"&gt;borates&lt;/a&gt;&lt;/p&gt;
 &lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Butylphenyl Methylpropional and D4 are added to the ingredients Korea limits and the EU bans without conditions, following MFDS Notice No. 2025-63 (limits of 0.14% and 8.7%, in force since March 3, 2026). That group now counts 14 ingredients and the checklist nine entries.&lt;/p&gt;
+&lt;p style="line-height: 1.7; margin: 1em 0; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated January 1, 2027:&lt;/em&gt; The number of ingredients Korea limits and the EU bans is corrected to 41, of which 27 are conditional. Sodium Hydroxymethylglycinate is no longer counted, because Regulation (EU) 2022/1531 deleted its Annex II entry. Cumin seed extract is no longer counted, because the EU restricts it and does not ban it.&lt;/p&gt;
 </description>
 </item>
 <item>
@@ -792,7 +793,7 @@
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;The fifteen most-regulated chemically defined fragrance ingredients are homosalate, ethylhexyl salicylate, diethylene glycol, salicylic acid, methyl alcohol, resorcinol, butylparaben, o-phenylphenol, sorbic acid, and a run of benzoates and parabens. Every one carries concentration limits. Two carry a prohibition alongside.&lt;/p&gt;
 
-&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Eleven of the fifteen most-regulated plant-derived ones are citrus, and most of those carry a limit of one part per million. Lemon flower, leaf and stem oil. Grapefruit fruit water and grapefruit peel oil. Pomelo peel oil, pomelo water, and a combined pomelo and grapefruit water. Lime peel oil, lime peel water, lime leaf oil, Tahitian lime peel oil. Tangerine leaf oil. The four that are not citrus are cumin seed extract, bay leaf oil, rue oil and sassafras root oil, the last of which is prohibited outright in all eight markets where it appears.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7;"&gt;Eleven of the fifteen most-regulated plant-derived ones are citrus, and most of those carry a limit of one part per million. Lemon flower, leaf and stem oil. Grapefruit fruit water and grapefruit peel oil. Pomelo peel oil, pomelo water, and a combined pomelo and grapefruit water. Lime oil, lime peel oil, lime peel water, lime leaf oil. Tangerine leaf oil. The four that are not citrus are rue oil, sassafras root oil, Peru balsam resin and quinine. Sassafras root oil is prohibited outright in all eight markets where it appears.&lt;/p&gt;
 
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;A limit of 1 ppm and a limit of 10 percent are both limits. They are not the same instruction to a formulator.&lt;/p&gt;
 
@@ -866,6 +867,7 @@
 &lt;p style="margin:0 0 18px;line-height:1.7;"&gt;For the underlying data, see &lt;a href="https://rapidapi.com/han8212/api/k-beauty-cosmetic-ingredients" target="_blank" rel="noopener"&gt;K-Beauty Cosmetic Ingredients&lt;/a&gt; on RapidAPI.&lt;/p&gt;
 &lt;p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated November 15, 2026:&lt;/em&gt; Data source note updated.&lt;/p&gt;
 &lt;p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated December 12, 2026:&lt;/em&gt; Data source note updated.&lt;/p&gt;
+&lt;p style="margin:0 0 18px;line-height:1.7; font-size: 0.9em; color: #555;"&gt;&lt;em&gt;Updated January 1, 2027:&lt;/em&gt; The list of the most-regulated plant-derived ingredients is corrected.&lt;/p&gt;
 </description>
 </item>
 <item>
